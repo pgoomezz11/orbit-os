@@ -20,7 +20,7 @@ export interface SegmentRow {
   criteria_json: Criteria; channel: "email" | "sms"; is_system: boolean; updated_at: string;
 }
 export const getSegments = cache(async () =>
-  sql<SegmentRow>("select segment_id, slug, name, description, criteria_json, channel, is_system, updated_at::text from segment order by is_system desc, slug nulls last, created_at desc limit 200"));
+  sql<SegmentRow>("select segment_id, slug, name, description, criteria_json, channel, is_system, updated_at::text from segment order by is_system desc, case when is_system then name end, created_at desc limit 200"));
 
 export async function getSegment(idOrSlug: string): Promise<SegmentRow | null> {
   const isUuid = /^[0-9a-f-]{36}$/i.test(idOrSlug);
@@ -138,6 +138,6 @@ export async function getUnificationExample() {
     select l.contact_id from contact_source_link l join contact c using (contact_id)
     where c.contact_status = 'active' group by l.contact_id
     having count(distinct l.source_name) = 3
-    order by bool_or(l.match_method = 'phone_conflict') desc, count(*) asc, l.contact_id limit 1`);
+    order by count(*) asc, bool_or(l.match_method = 'phone_conflict') desc, l.contact_id limit 1`);
   return rows[0]?.contact_id ?? null;
 }

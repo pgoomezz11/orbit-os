@@ -25,7 +25,7 @@ export function Panel({ title, subtitle, action, children, className, padded = t
   title?: ReactNode; subtitle?: ReactNode; action?: ReactNode; children: ReactNode; className?: string; padded?: boolean;
 }) {
   return (
-    <section className={cx("rounded-xl border border-line bg-surface/70", className)}>
+    <section className={cx("min-w-0 rounded-xl border border-line bg-surface/70", className)}>
       {(title || action) && (
         <header className="flex items-start justify-between gap-3 border-b border-line-soft px-4 py-3 sm:px-5">
           <div className="min-w-0">

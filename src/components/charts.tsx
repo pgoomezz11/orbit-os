@@ -50,9 +50,9 @@ export function RevenueChart({ data }: { data: Row[] }) {
 }
 
 export function AcquisitionChart({ data }: { data: Row[] }) {
-  if (!data.length) return <div className="flex h-48 items-center justify-center text-sm text-ink-3">No new contacts in this period.</div>;
+  if (!data.length) return <div className="flex h-80 items-center justify-center text-sm text-ink-3">No new contacts in this period.</div>;
   return (
-    <div className="h-48" role="img" aria-label="New contacts per month">
+    <div className="h-80" role="img" aria-label="New contacts per month">
       <ResponsiveContainer width="100%" height="100%">
         <AreaChart data={data} margin={{ top: 4, right: 4, left: -20, bottom: 0 }}>
           <defs><linearGradient id="acq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8b5cf6" stopOpacity={0.35} /><stop offset="1" stopColor="#8b5cf6" stopOpacity={0} /></linearGradient></defs>

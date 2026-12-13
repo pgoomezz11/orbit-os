@@ -109,7 +109,7 @@ export default async function Customer360({ params, searchParams }: { params: Pr
       </section>
 
       <div className="mt-4 grid gap-4 xl:grid-cols-[1fr_380px]">
-        <div className="space-y-4">
+        <div className="min-w-0 space-y-4">
           {/* timeline */}
           <Panel title="Interaction timeline" subtitle={`${d.interactions.length} interactions from ${sources.size} source systems, newest first`}>
             {d.interactions.length === 0 ? <p className="text-sm text-ink-3">No interactions with a valid date.</p> : (
@@ -197,7 +197,7 @@ export default async function Customer360({ params, searchParams }: { params: Pr
           </Panel>
         </div>
 
-        <div className="space-y-4">
+        <div className="min-w-0 space-y-4">
           {/* loyalty */}
           <Panel title="Loyalty progress" subtitle="Tier is based on historical spend and is separate from lifecycle">
             {p.loyalty_tier ? (

@@ -85,7 +85,7 @@ export default async function IdentityLab() {
 
       <div className="mt-4 grid gap-4 xl:grid-cols-[1.2fr_1fr]">
         <Panel padded={false} title="The identity rule" subtitle="Passes run in order; a row resolved by an earlier pass is never reconsidered">
-          <table className="w-full text-sm">
+          <div className="overflow-x-auto"><table className="w-full min-w-[620px] text-sm">
             <thead className="border-b border-line-soft"><tr><Th>Pass</Th><Th>Rule</Th><Th>Confidence</Th><Th>Action</Th><Th right>Rows</Th></tr></thead>
             <tbody className="divide-y divide-line-soft">
               {PASSES.map((p) => (
@@ -98,7 +98,7 @@ export default async function IdentityLab() {
                 </tr>
               ))}
             </tbody>
-          </table>
+          </table></div>
           <div className="space-y-1.5 border-t border-line-soft px-5 py-3 text-xs text-ink-2">
             <p><b className="text-ink">Normalisation first.</b> Emails trimmed + lowercased (Gmail dots and +tags kept: guessing a provider&apos;s rules risks false merges). Phones to E.164 within the documented synthetic range. Names compared without case, accents or double spaces; the original stays for display. Dates only in documented formats — <Code>04-03-2025</Code> is rejected as ambiguous, never guessed.</p>
             <p><b className="text-ink">What it refuses to do:</b> merge on a name, even with the same city; merge two people who share a family phone; attribute a row whose phone belongs to several people.</p>

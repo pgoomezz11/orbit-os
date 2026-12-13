@@ -20,7 +20,7 @@ const TYPE_LABEL: Record<string, string> = {
 export default async function CommandCenter({ searchParams }: { searchParams: Promise<{ range?: string }> }) {
   const sp = await searchParams;
   const range: Range = sp.range && sp.range in RANGES ? (sp.range as Range) : "24m";
-  const [cfg, profiles, suppressed, recent, idOv] = await Promise.all([getConfig(), getProfiles(), getSuppressed(), getRecentActivity(8), getIdentityOverview()]);
+  const [cfg, profiles, suppressed, recent, idOv] = await Promise.all([getConfig(), getProfiles(), getSuppressed(), getRecentActivity(6), getIdentityOverview()]);
   const ref = new Date(cfg.reference_date + "T00:00:00Z");
   const from = range === "all" ? null : new Date(Date.UTC(ref.getUTCFullYear(), ref.getUTCMonth() - (range === "12m" ? 12 : 24), 1)).toISOString().slice(0, 10);
   const monthly = await getMonthly(from);
@@ -48,7 +48,7 @@ export default async function CommandCenter({ searchParams }: { searchParams: Pr
 
   return (
     <>
-      <PageHeader eyebrow="Command Center" title="Good morning, ORBIT."
+      <PageHeader eyebrow="Command Center" title="Welcome back to ORBIT."
         description={<>A live view of the unified customer base. Figures are calculated from the database as of the reference date <b className="font-medium text-ink">{fmtDate(cfg.reference_date)}</b>.</>}
         actions={
           <div className="flex rounded-lg border border-line bg-surface p-0.5 text-xs" role="group" aria-label="Date range">

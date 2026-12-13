@@ -61,7 +61,7 @@ export default async function DataQualityPage() {
 
       <div className="mt-4 grid gap-4 xl:grid-cols-2">
         <Panel padded={false} title="Quality by source" subtitle="Field findings written by the normalisation step">
-          <table className="w-full text-sm">
+          <div className="overflow-x-auto"><table className="w-full min-w-[560px] text-sm">
             <thead className="border-b border-line-soft"><tr><Th>Source</Th><Th right>Rows</Th><Th right>Linked</Th><Th right>Duplicates</Th><Th right>Missing</Th><Th right>Invalid</Th><Th right>Ambiguous</Th></tr></thead>
             <tbody className="divide-y divide-line-soft">
               {ov.srcQuality.map((s) => (
@@ -69,7 +69,7 @@ export default async function DataQualityPage() {
                   <Td right>{s.duplicate_rows}</Td><Td right>{s.missing_values}</Td><Td right>{s.invalid_values}</Td><Td right>{s.ambiguous_values}</Td></tr>
               ))}
             </tbody>
-          </table>
+          </table></div>
           <div className="border-t border-line-soft px-4 py-3">
             <div className="mb-2 text-[11px] uppercase tracking-wider text-ink-3">Findings by field</div>
             <div className="flex flex-wrap gap-1.5">
@@ -83,7 +83,7 @@ export default async function DataQualityPage() {
           </div>
         </Panel>
 
-        <div className="space-y-4">
+        <div className="min-w-0 space-y-4">
           <Panel padded={false} title="Consent coverage" subtitle="Effective status per channel, active contacts">
             <table className="w-full text-sm">
               <thead className="border-b border-line-soft"><tr><Th>Status</Th><Th right>Email</Th><Th right>SMS</Th></tr></thead>

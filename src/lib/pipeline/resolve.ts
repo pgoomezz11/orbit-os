@@ -252,7 +252,7 @@ export function resolve(rows: Prepared[], existing: ExistingState, newId: () => 
           });
           for (const o of [owners[0], later]) {
             const l = o.seedKey ? links.get(o.seedKey) : undefined;
-            if (l) Object.assign(l, { status: "pending_review", confidence: "low" });
+            if (l) Object.assign(l, { pass: 3, status: "pending_review", confidence: "low", evidence: { rule: "Shares a phone with a contact of a different name. Not merged; queued for review.", shared_phone: phone } });
           }
         }
       }

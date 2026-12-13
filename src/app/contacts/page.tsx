@@ -89,7 +89,7 @@ export default async function ContactsPage({ searchParams }: { searchParams: Pro
           <option value="">Any reachability</option><option value="email">Email reachable</option><option value="sms">SMS reachable</option><option value="none">Unreachable</option>
         </select>
         <div className="flex gap-2">
-          <select name="minSpend" defaultValue={sp.minSpend ?? ""} className={cx(select, "flex-1")} aria-label="Minimum spend">
+          <select name="minSpend" defaultValue={sp.minSpend ?? ""} className={cx(select, "min-w-0 flex-1")} aria-label="Minimum spend">
             <option value="">Any spend</option><option value="100">€100+</option><option value="250">€250+</option><option value="750">€750+</option><option value="1500">€1,500+</option>
           </select>
           <button className="h-9 rounded-lg bg-accent px-3 text-sm font-medium text-white hover:bg-[#7c4ee8]">Apply</button>

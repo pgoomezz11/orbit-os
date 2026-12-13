@@ -12,7 +12,7 @@ export interface UNode {
 type Focus = "value" | "multi" | "crosssell" | "all";
 const FOCUS: Record<Focus, string> = { value: "High value", multi: "Multi-division", crosssell: "Cross-sell opportunities", all: "Everyone" };
 const TIER_COLOR: Record<string, string> = { explorer: "#8590a8", builder: "#818cf8", innovator: "#a78bfa", visionary: "#e9c46a", none: "#4b5266" };
-const DIV_POS: Record<Division, [number, number]> = { academy: [0, -250], connect: [217, 125], tools: [-217, 125] };
+const DIV_POS: Record<Division, [number, number]> = { academy: [0, -300], connect: [260, 150], tools: [-260, 150] };
 const CAP = 140;
 
 function hash(s: string) { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; } return h; }
@@ -24,7 +24,7 @@ export function UniverseGraph({ nodes }: { nodes: UNode[] }) {
   const [division, setDivision] = useState<string>("");
   const [q, setQ] = useState("");
   const [selected, setSelected] = useState<UNode | null>(null);
-  const [view, setView] = useState({ x: -420, y: -400, w: 840, h: 780 });
+  const [view, setView] = useState({ x: -500, y: -470, w: 1000, h: 900 });
   const drag = useRef<{ x: number; y: number; vx: number; vy: number } | null>(null);
   const svgRef = useRef<SVGSVGElement>(null);
 
@@ -50,12 +50,12 @@ export function UniverseGraph({ nodes }: { nodes: UNode[] }) {
       let x: number, y: number;
       if (n.used.length === 1) {
         const [dx, dy] = DIV_POS[n.used[0]];
-        const dist = 62 + ((h >> 8) % 90);
+        const dist = 70 + ((h >> 8) % 110);
         x = dx + Math.cos(ang) * dist; y = dy + Math.sin(ang) * dist;
       } else {
         const cx = n.used.reduce((s, d) => s + DIV_POS[d][0], 0) / n.used.length;
         const cy = n.used.reduce((s, d) => s + DIV_POS[d][1], 0) / n.used.length;
-        const jitter = n.used.length === 3 ? 40 + ((h >> 8) % 50) : 20 + ((h >> 8) % 45);
+        const jitter = n.used.length === 3 ? 70 + ((h >> 8) % 60) : 20 + ((h >> 8) % 55);
         x = cx * (n.used.length === 3 ? 0 : 1) + Math.cos(ang) * jitter; y = cy * (n.used.length === 3 ? 0 : 1) + Math.sin(ang) * jitter;
       }
       return { n, x, y, r };
@@ -66,14 +66,15 @@ export function UniverseGraph({ nodes }: { nodes: UNode[] }) {
         const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 0.01, min = a.r + b.r + 3;
         if (d < min) { const push = (min - d) / 2; a.x -= (dx / d) * push; a.y -= (dy / d) * push; b.x += (dx / d) * push; b.y += (dy / d) * push; }
       }
-      for (const p of pts) for (const [dx, dy] of Object.values(DIV_POS)) {
-        const d = Math.hypot(p.x - dx, p.y - dy); const min = 36 + p.r;
+      for (const p of pts) for (const [dx, dy, core] of [...Object.values(DIV_POS).map(([a, b]) => [a, b, 0]), [0, 0, 1]]) {
+        const d = Math.hypot(p.x - dx, p.y - dy); const min = (core ? 48 : 40) + p.r;
         if (d < min) { p.x = dx + ((p.x - dx) / (d || 1)) * min; p.y = dy + ((p.y - dy) / (d || 1)) * min; }
       }
     }
     return pts;
   }, [visible, maxSpend]);
 
+  const labelled = useMemo(() => new Set(placed.slice(0, 12).map((p) => p.n.id)), [placed]);
   const zoom = (f: number) => setView((v) => ({ x: v.x + (v.w * (1 - f)) / 2, y: v.y + (v.h * (1 - f)) / 2, w: v.w * f, h: v.h * f }));
   const onDown = (e: RPointerEvent) => { (e.target as Element).setPointerCapture?.(e.pointerId); drag.current = { x: e.clientX, y: e.clientY, vx: view.x, vy: view.y }; };
   const onMove = (e: RPointerEvent) => {
@@ -104,7 +105,7 @@ export function UniverseGraph({ nodes }: { nodes: UNode[] }) {
           onPointerDown={onDown} onPointerMove={onMove} onPointerUp={() => (drag.current = null)} onPointerLeave={() => (drag.current = null)}
           onWheel={(e) => zoom(e.deltaY > 0 ? 1.1 : 0.9)} role="img" aria-label="Relationship graph of customers and ORBIT divisions">
           <defs><radialGradient id="core"><stop offset="0" stopColor="#a78bfa" /><stop offset="1" stopColor="#6366f1" /></radialGradient></defs>
-          {[130, 250, 360].map((r) => <circle key={r} r={r} fill="none" stroke="#1e2331" strokeDasharray="2 6" />)}
+          {[150, 300, 430].map((r) => <circle key={r} r={r} fill="none" stroke="#1e2331" strokeDasharray="2 6" />)}
           {Object.entries(DIV_POS).map(([d, [x, y]]) => <line key={d} x1={0} y1={0} x2={x} y2={y} stroke={DIVISION_COLOR[d as Division]} strokeOpacity={0.35} strokeWidth={1.5} />)}
           {placed.map(({ n, x, y }) => n.used.map((d) => (
             <line key={n.id + d} x1={x} y1={y} x2={DIV_POS[d][0]} y2={DIV_POS[d][1]} stroke={DIVISION_COLOR[d]}
@@ -113,8 +114,8 @@ export function UniverseGraph({ nodes }: { nodes: UNode[] }) {
           <circle r={30} fill="url(#core)" /><text y={4} textAnchor="middle" fontSize={11} fontWeight={600} fill="#fff" letterSpacing="1.5">ORBIT</text>
           {Object.entries(DIV_POS).map(([d, [x, y]]) => (
             <g key={d} transform={`translate(${x} ${y})`}>
-              <circle r={24} fill="#151925" stroke={DIVISION_COLOR[d as Division]} strokeWidth={2} />
-              <text y={4} textAnchor="middle" fontSize={10} fontWeight={600} fill="#f4f5fa">{DIVISION_NAME[d as Division]}</text>
+              <circle r={30} fill="#151925" stroke={DIVISION_COLOR[d as Division]} strokeWidth={2} />
+              <text y={4} textAnchor="middle" fontSize={11} fontWeight={600} fill="#f4f5fa">{DIVISION_NAME[d as Division]}</text>
             </g>
           ))}
           {placed.map(({ n, x, y, r }) => (
@@ -123,12 +124,12 @@ export function UniverseGraph({ nodes }: { nodes: UNode[] }) {
               onKeyDown={(e) => e.key === "Enter" && setSelected(n)} opacity={selected && selected.id !== n.id ? 0.35 : 1}>
               <circle r={r} fill={TIER_COLOR[n.tier ?? "none"]} fillOpacity={inactive(n) ? 0.25 : 0.9} stroke={inactive(n) ? TIER_COLOR[n.tier ?? "none"] : "#151925"}
                 strokeWidth={selected?.id === n.id ? 3 : 1.5} strokeDasharray={inactive(n) ? "2 2" : undefined} />
-              {r > 12 && view.w < 1000 && <text y={r + 11} textAnchor="middle" fontSize={9} fill="#9ba3b5">{(n.name ?? "").split(" ")[0]}</text>}
+              {labelled.has(n.id) && <text y={r + 11} textAnchor="middle" fontSize={9} fill="#9ba3b5">{(n.name ?? "").split(" ")[0]}</text>}
             </g>
           ))}
         </svg>
         <div className="absolute bottom-3 left-3 flex flex-col gap-1">
-          {[[ZoomIn, () => zoom(0.8), "Zoom in"], [ZoomOut, () => zoom(1.25), "Zoom out"], [Maximize2, () => setView({ x: -420, y: -400, w: 840, h: 780 }), "Reset view"]].map(([I, fn, l]) => {
+          {[[ZoomIn, () => zoom(0.8), "Zoom in"], [ZoomOut, () => zoom(1.25), "Zoom out"], [Maximize2, () => setView({ x: -500, y: -470, w: 1000, h: 900 }), "Reset view"]].map(([I, fn, l]) => {
             const Icon = I as typeof ZoomIn;
             return <button key={l as string} onClick={fn as () => void} aria-label={l as string} className="rounded-md border border-line bg-surface p-1.5 text-ink-2 hover:text-ink"><Icon className="h-4 w-4" /></button>;
           })}
