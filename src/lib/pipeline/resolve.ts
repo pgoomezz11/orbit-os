@@ -244,6 +244,7 @@ export function resolve(rows: Prepared[], existing: ExistingState, newId: () => 
         // contradictory evidence: same phone, different people's names -> escalate, never merge
         for (let i = 1; i < owners.length; i++) {
           const later = owners[i];
+          if (!later.isNew && !owners[0].isNew) continue; // already reviewed in an earlier run
           const [src, rowId] = (later.seedKey ?? "academy:?").split(":") as [SourceName, string];
           reviews.push({
             reason: "shared_phone_different_names", source: src, rowId, contactId: later.id, candidateId: owners[0].id,

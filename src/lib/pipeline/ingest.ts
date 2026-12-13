@@ -81,7 +81,8 @@ export async function runResolution(db: Db): Promise<ResolutionStats & { written
     `select c.contact_id, c.name_key, c.city_key, c.display_name, c.city,
             (select l.source_name || ':' || l.source_row_id from contact_source_link l
               where l.contact_id = c.contact_id and l.match_method = 'new_contact' order by l.link_id limit 1) as seed_key
-     from contact c where c.contact_status = 'active' order by c.created_at, c.contact_id`);
+     from contact c where c.contact_status = 'active'
+     order by (select min(l.link_id) from contact_source_link l where l.contact_id = c.contact_id), c.contact_id`);
   const idents = await db.query(
     `select i.contact_id, i.kind, i.value from contact_identifier i join contact c on c.contact_id = i.contact_id where c.contact_status = 'active'`);
   const existing: ExistingState = {
