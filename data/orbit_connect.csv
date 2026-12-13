@@ -1,0 +1,151 @@
+event_registration_id,attendee_name,mobile,city,event_name,event_category,event_date,attendance_status,ticket_price_eur,consent_sms,consent_date
+CON-00001,SOFÍA RODRÍGUEZ MUÑOZ,+44 7700 900802,Barcelona,Investor Networking Experience,Networking,2023-01-29,attended,199,N,2023-01-29
+CON-00002,TOMÁS SERRANO MARÍN,+44 7700 900785,"barcelona ",Founder Meetup,Meetup,2023-03-01,attended,19,Y,2023-03-01
+CON-00003,NURIA NAVARRO BLANCO,+44 7700 900004,Bilbao,Private Founder Dinner,Exclusive,2023-05-10,attended,249,N,2023-05-10
+CON-00004,Óscar Lozano Díaz,07700 900514,Granada,Startup Weekend,Workshop,2023-06-18,attended,79,N,2023-06-18
+CON-00005,JOAQUÍN NAVARRO ROMERO,(+44) 7700-900-479,Bilbao,Startup Weekend,Workshop,2023-08-24,attended,79,Y,2023-08-24
+CON-00006,Víctor Guerrero Romero,+44 7700 900593,Málaga,Startup Weekend,Workshop,2023-10-01,attended,79,N,2023-10-01
+CON-00007,Raúl Herrera Gil,07700 900270,Valencia,Investor Networking Experience,Networking,2023-10-01,attended,199,Y,2023-10-01
+CON-00008,carmen romero pérez,+44 7700 900355,Bilbao,Founder Meetup,Meetup,2023-10-13,attended,19,Y,2023-10-13
+CON-00009,Héctor  Cano Méndez,+44 7700 900507,Sevilla,Private Founder Dinner,Exclusive,2023-10-18,attended,249,Y,2023-10-18
+CON-00010,Sergio  Torres Herrera,(+44) 7700-900-082,Barcelona,AI Networking Night,Networking,2023-10-30,attended,29,Y,2023-10-30
+CON-00011," Héctor Cano Méndez ",07700 900507,Sevilla,Private Founder Dinner,Exclusive,2023-11-03,attended,249,Y,2023-11-03
+CON-00012,Tomás Serrano Marín,+44 7700 900785,Barcelona,Investor Networking Experience,Networking,2023-11-14,attended,199,Y,2023-11-14
+CON-00013,Noelia Peña Castillo,0044 7700 900 003,Madrid,Investor Networking Experience,Networking,2023-12-16,no_show,199,Y,2023-12-16
+CON-00014,Eva Molina Romero,+44 7700 900914,Sevilla,Private Founder Dinner,Exclusive,2023-12-19,attended,249,,
+CON-00015,ANDRÉS CORTÉS NÚÑEZ,0044 7700 900 216,Bilbao,Investor Networking Experience,Networking,2024-01-06,attended,199,N,2024-01-06
+CON-00016,Raúl Herrera Gil,+447700900270,Valencia,AI Networking Night,Networking,2024-01-16,attended,29,Y,2024-01-16
+CON-00017,+447700900638,+447700900638,Málaga,AI Networking Night,Networking,2024-03-02,attended,29,withdrawn,2024-03-02
+CON-00018,Óscar Lozano Ramírez,(+44) 7700-900-941,"barcelona ",Private Founder Dinner,Exclusive,2024-03-10,no_show,249,,
+CON-00019,Óscar  Castro Álvarez,7700 9001,Barcelona,Investor Networking Experience,Networking,2024-03-30,cancelled,199,N,2024-03-30
+CON-00020,Óscar Lozano Ramírez,0044 7700 900 941,"barcelona ",Founder Meetup,Meetup,2024-04-30,cancelled,19,,
+CON-00021,Samuel Núñez Castillo,+44 7700 900430,Madrid,Founder Meetup,Meetup,2024-05-04,atended,19,N,2024-05-04
+CON-00022,07700 900666,07700 900666,Madrid,Investor Networking Experience,Networking,2024-05-23,attended,199,,
+CON-00023,Carmen Serrano García,0044 7700 900 970,MADRID,ORBIT Innovation Summit,Conference,2024-06-09,attended,149,N,2024-06-09
+CON-00024,SERGIO NAVARRO MUÑOZ,0044 7700 900 623,Valencia,Startup Weekend,Workshop,2024-06-28,attended,79,Y,2024-06-28
+CON-00025,Carmen Castro Rubio,0044 7700 900 753,Málaga,ORBIT Innovation Summit,Conference,2024-06-28,attended,149,Y,2024-06-28
+CON-00026,Noelia Peña Castillo,(+44) 7700-900-003,Madrid,AI Networking Night,Networking,2024-06-29,attended,29,Y,2024-06-29
+CON-00027,EVA MOLINA ROMERO,+44 7700 900914,Sevilla,Investor Networking Experience,Networking,2024-07-24,attended,199,,
+CON-00028,Javier Gómez Sánchez,(+44) 7700-900-060,Barcelona,Private Founder Dinner,Exclusive,2024-07-25,attended,249,N,2024-07-25
+CON-00029,Mario Ortega Blanco,+447700900999,Zaragoza,Investor Networking Experience,Networking,2024-07-27,attended,199,Y,2024-07-27
+CON-00030,Nerea Castillo Romero,07700 900827,Madrid,AI Networking Night,Networking,2024-08-11,no_show,0,N,2024-08-11
+CON-00031,Rocío Rodríguez Torres,12345,Madrid,AI Networking Night,Networking,2024-08-18,no_show,29,N,2024-08-18
+CON-00032,(+44) 7700-900-325,,Madrid,Founder Meetup,Meetup,2024-10-09,no_show,19,Y,2024-10-09
+CON-00033,(+44) 7700-900-325,,Madrid,Founder Meetup,Meetup,2024-10-09,no_show,19,Y,2024-10-09
+CON-00034,Ainhoa Lozano Garrido,+447700900824,Madrid,Founder Meetup,Meetup,2024-10-18,attended,19,Y,2024-10-18
+CON-00035,Inés Calvo Iglesias,(+44) 7700-900-826,Valencia,Investor Networking Experience,Networking,2024-10-24,attended,0,,
+CON-00036,Gonzalo Ortega Rubio,0044 7700 900 935,Sevilla,AI Networking Night,Networking,2024-10-26,attended,0,Y,2024-10-26
+CON-00037,Inés Calvo Iglesias,+44 7700 900826,Valencia,Private Founder Dinner,Exclusive,2024-12-09,no_show,249,,
+CON-00038,Ines Calvo Iglesias,0044 7700 900 826,Valencia,Private Founder Dinner,Exclusive,2024-12-15,attended,249,,
+CON-00039," Alba Blanco Torres ",+44 7700 900788,Madrid,Founder Meetup,Meetup,2024-12-25,attended,0,Y,2024-12-25
+CON-00040,Javier Garrido Vidal,+44 7700 900281,Madrid,Private Founder Dinner,Exclusive,2024-12-29,attended,0,N,2024-12-29
+CON-00041,Íñigo Sánchez Peña,+44 7700 900065,"zaragoza ",Private Founder Dinner,Exclusive,2024-12-29,cancelled,249,N,2024-12-29
+CON-00042,Javier Garrido Vidal,07700 900281,Madrid,ORBIT Innovation Summit,Conference,2025-01-24,attended,149,N,2025-01-24
+CON-00043,Enrique Calvo Castillo,(+44) 7700-900-936,"barcelona ",Startup Weekend,Workshop,2025-01-26,atended,79,,
+CON-00044,Joaquín Vidal Fernández,(+44) 7700-900-933,Bilbao,Founder Meetup,Meetup,2025-01-27,attended,19,Y,2025-01-27
+CON-00045,Lorena Martinez Nunez,+44 7700 900945,"bilbao ",Startup Weekend,Workshop,2025-02-07,no_show,79,N,2025-02-07
+CON-00046,+44 7700 900904,,Madrid,Startup Weekend,Workshop,2025-02-08,cancelled,79,Y,2025-02-08
+CON-00047,Gonzalo Herrera Torres,+447700900174,VALENCIA,Investor Networking Experience,Networking,2025-02-12,attended,0,,
+CON-00048,Raúl López Rodríguez,(+44) 7700-900-867,ZARAGOZA,Investor Networking Experience,Networking,2025-02-23,cancelled,199,N,2025-02-23
+CON-00049,Paula Lopez Martinez,0044 7700 900 301,Madrid,Founder Meetup,Meetup,2025-03-03,attended,0,,
+CON-00050,Eva Ortega León,07700 900984,ZARAGOZA,Investor Networking Experience,Networking,2025-03-16,attended,199,Y,2025-03-16
+CON-00051,Ángel Medina Rodríguez,0044 7700 900 711,Madrid,Private Founder Dinner,Exclusive,2025-04-06,cancelled,249,Y,2025-04-06
+CON-00052,Javier Gómez Sánchez,+447700900060,Barcelona,Investor Networking Experience,Networking,2025-04-08,attended,199,N,2025-04-08
+CON-00053,Héctor López Castillo,0044 7700 900 637,Madrid,AI Networking Night,Networking,2025-04-23,no_show,29,N,2025-04-23
+CON-00054,Enrique Calvo Castillo,+447700900936,Barcelona,Founder Meetup,Meetup,2025-05-13,attended,19,,
+CON-00055,Daniel León Calvo,0044 7700 900 591,Valencia,Investor Networking Experience,Networking,2025-05-14,cancelled,199,N,2025-05-14
+CON-00056,Ángel Medina Rodríguez,0044 7700 900 711,Madrid,Private Founder Dinner,Exclusive,2025-05-23,attended,249,Y,2025-05-23
+CON-00057,Carmen Navarro Sánchez,+44 7700 900416,"granada ",Founder Meetup,Meetup,2025-05-26,no_show,19,N,2025-05-26
+CON-00058,José Castillo Herrera,0044 7700 900 349,Barcelona,Private Founder Dinner,Exclusive,2025-05-28,no_show,249,N,2025-05-28
+CON-00059,Carmen Navarro Sánchez,(+44) 7700-900-416,Granada,Founder Meetup,Meetup,2025-06-03,attended,19,N,2025-06-03
+CON-00060,Irene Vidal Martínez,+44 7700 900574,VALENCIA,Founder Meetup,Meetup,2025-06-23,attended,19,N,2025-06-23
+CON-00061,Martina Núñez Cano,+44 7700 900236,Valencia,ORBIT Innovation Summit,Conference,2025-07-03,attended,149,Y,2025-07-03
+CON-00062,inés calvo iglesias,0044 7700 900 826,Valencia,Investor Networking Experience,Networking,2025-07-03,attended,199,,
+CON-00063,Lucía Muñoz Peña,(+44) 7700-900-859,Valencia,ORBIT Innovation Summit,Conference,2025-07-04,attended,149,N,2025-07-04
+CON-00064,Raúl López Rodríguez,07700 900867,ZARAGOZA,AI Networking Night,Networking,2025-07-10,attended,29,N,2025-07-10
+CON-00065,MARIO RODRÍGUEZ HERRERA,+44 7700 900793,Barcelona,Founder Meetup,Meetup,2025-07-14,attended,19,withdrawn,2025-07-14
+CON-00066,javier peña castillo,(+44) 7700-900-830,Sevilla,ORBIT Innovation Summit,Conference,2025-07-17,attended,149,Y,2025-07-17
+CON-00067,Rubén Cabrera Núñez,+44 7700 900652,"bilbao ",Startup Weekend,Workshop,2025-07-17,cancelled,79,Y,2025-07-17
+CON-00068,Javier Peña Castillo,+447700900830,Sevilla,Startup Weekend,Workshop,2025-07-18,attended,79,Y,2025-07-18
+CON-00069,Celia  Castro Rodríguez,(+44) 7700-900-627,"málaga ",ORBIT Innovation Summit,Conference,2025-08-03,no_show,149,Y,2025-08-03
+CON-00070," Ana Lozano Serrano ",+447700900493,Madrid,Founder Meetup,Meetup,2025-08-04,attended,19,,
+CON-00071,Gonzalo López Ramírez,(+44) 7700-900-519,Zaragoza,Investor Networking Experience,Networking,2025-08-04,attended,199,Y,2025-08-04
+CON-00072,Ángel Rodríguez Peña,0044 7700 900 882,Sevilla,Investor Networking Experience,Networking,2025-08-21,attended,199,,
+CON-00073,Celia Castro Rodriguez,07700 900627,Málaga,Startup Weekend,Workshop,2025-09-24,attended,79,Y,2025-09-24
+CON-00074,Javier Garrido Vidal,+447700900281,Madrid,Investor Networking Experience,Networking,2025-10-01,attended,199,N,2025-10-01
+CON-00075,Celia Castro Rodríguez,0044 7700 900 627,Málaga,Startup Weekend,Workshop,2025-10-09,attended,79,Y,2025-10-09
+CON-00076,Tomás Torres Peña,+44 7700 900126,Granada,Founder Meetup,Meetup,2025-10-14,attended,0,Y,2025-10-14
+CON-00077,Lorena Martínez Núñez,+44 7700 900945,Bilbao,Private Founder Dinner,Exclusive,2025-10-15,attended,249,N,2025-10-15
+CON-00078," Irene Vidal Martínez ",07700 900574,Valencia,ORBIT Innovation Summit,Conference,2025-10-15,cancelled,149,N,2025-10-15
+CON-00079,Óscar Gil López,+447700900029,Madrid,Investor Networking Experience,Networking,2025-10-17,attended,199,Y,2025-10-17
+CON-00080,Joaquín Ortega Medina,+44 7700 900700,Madrid,ORBIT Innovation Summit,Conference,2025-10-26,attended,0,withdrawn,2025-10-26
+CON-00081,Daniel Gil García,07700 900259,Madrid,ORBIT Innovation Summit,Conference,2025-11-12,attended,149,Y,2025-11-12
+CON-00082,Lucia Munoz Pena,+44 7700 900859,Valencia,Investor Networking Experience,Networking,2025-11-18,attended,199,N,2025-11-18
+CON-00083,ÁNGEL FERNÁNDEZ CORTÉS,0044 7700 900 243,Madrid,AI Networking Night,Networking,2025-11-28,attended,29,Y,2025-11-28
+CON-00084," Cristina Medina Ramírez ",+44 7700 900226,Bilbao,Startup Weekend,Workshop,2025-12-03,cancelled,79,withdrawn,2025-12-03
+CON-00085,GONZALO LÓPEZ RAMÍREZ,+44 7700 900519,Zaragoza,Startup Weekend,Workshop,2025-12-18,attended,79,Y,2025-12-18
+CON-00086,CRISTINA MEDINA RAMÍREZ,+44 7700 900226,Bilbao,Private Founder Dinner,Exclusive,2025-12-19,cancelled,249,Y,2025-12-19
+CON-00087,Cristina Medina Ramírez,+44 7700 900226,Bilbao,ORBIT Innovation Summit,Conference,2025-12-21,attended,149,Y,2025-12-21
+CON-00088,TOMÁS TORRES PEÑA,(+44) 7700-900-126,Granada,ORBIT Innovation Summit,Conference,2025-12-21,cancelled,149,Y,2025-12-21
+CON-00089,Claudia Méndez Guerrero,(+44) 7700-900-022,Málaga,ORBIT Innovation Summit,Conference,2025-12-21,attended,149,Y,2025-12-21
+CON-00090,javier díaz medina,0044 7700 900 303,BARCELONA,Founder Meetup,Meetup,2025-12-31,attended,19,Y,2025-12-31
+CON-00091,Diego Peña Sánchez,(+44) 7700-900-077,Madrid,ORBIT Innovation Summit,Conference,2026-01-03,attended,149,,
+CON-00092,Diego Pena Sanchez,07700 900077,Madrid,Founder Meetup,Meetup,2026-01-05,cancelled,19,,
+CON-00093,José Peña Ramírez,07700 900213,Madrid,Investor Networking Experience,Networking,2026-01-06,attended,199,Y,2026-01-06
+CON-00094,DANIEL GIL GARCÍA,12345,Madrid,Startup Weekend,Workshop,2026-01-09,attended,79,Y,2026-01-09
+CON-00095,Lucía Muñoz Peña,+44 7700 900859,Valencia,Private Founder Dinner,Exclusive,2026-01-12,cancelled,249,N,2026-01-12
+CON-00096,JOSÉ CASTILLO HERRERA,0044 7700 900 349,Barcelona,Investor Networking Experience,Networking,2026-01-22,attended,199,N,2026-01-22
+CON-00097,JOSÉ CASTILLO HERRERA,0044 7700 900 349,Barcelona,Investor Networking Experience,Networking,2026-01-22,attended,199,N,2026-01-22
+CON-00098,óscar gil lópez,07700 900029,Madrid,Investor Networking Experience,Networking,2026-01-22,attended,199,Y,2026-01-22
+CON-00099,Rubén Fernández Pérez,+447700900290,Málaga,Founder Meetup,Meetup,2026-01-22,attended,19,Y,2026-01-22
+CON-00100,Rocío Fernández Sánchez,07700 900241,Valencia,Startup Weekend,Workshop,2026-02-03,attended,79,Y,2026-02-03
+CON-00101,Daniel León Calvo,+44 7700 900591,Valencia,Startup Weekend,Workshop,2026-02-21,attended,79,N,2026-02-21
+CON-00102,Daniel León Calvo,+44 7700 900591,Valencia,Startup Weekend,Workshop,2026-02-21,attended,79,N,2026-02-21
+CON-00103,andrés león guerrero,0044 7700 900 217,Madrid,Investor Networking Experience,Networking,2026-02-23,attended,199,Y,2026-02-23
+CON-00104,María Medina Iglesias,0044 7700 900 631,Madrid,Founder Meetup,Meetup,2026-02-27,no_show,19,Y,2026-02-27
+CON-00105,Nerea Rodríguez Ortega,(+44) 7700-900-342,Madrid,Private Founder Dinner,Exclusive,2026-03-04,attended,249,N,2026-03-04
+CON-00106,Óscar Gil López,07700 900029,Madrid,Investor Networking Experience,Networking,2026-03-08,attended,199,Y,2026-03-08
+CON-00107,0044 7700 900 162,0044 7700 900 162,Barcelona,Private Founder Dinner,Exclusive,2026-03-13,attended,249,Y,2026-03-13
+CON-00108,Lorena Núñez Prieto,0044 7700 900 249,Barcelona,Founder Meetup,Meetup,2026-04-18,cancelled,19,Y,2026-04-18
+CON-00109,07700 900162,,BARCELONA,AI Networking Night,Networking,2026-04-23,attended,29,Y,2026-04-23
+CON-00110,(+44) 7700-900-152,(+44) 7700-900-152,Málaga,Private Founder Dinner,Exclusive,2026-04-27,attended,249,,
+CON-00111,Martina Herrera López,+447700900585,VALENCIA,Founder Meetup,Meetup,2026-05-01,attended,19,Y,2026-05-01
+CON-00112,CRISTINA MEDINA RAMÍREZ,+447700900226,Bilbao,Investor Networking Experience,Networking,2026-05-05,no_show,199,Y,2026-05-05
+CON-00113,+44 7700 900303,+44 7700 900303,Barcelona,Founder Meetup,Meetup,2026-05-06,attended,19,Y,2026-05-06
+CON-00114,Óscar  Gil López,0044 7700 900 029,Madrid,Investor Networking Experience,Networking,2026-05-09,no_show,199,Y,2026-05-09
+CON-00115,José Castillo Herrera,07700 900349,Barcelona,Startup Weekend,Workshop,2026-05-14,attended,79,N,2026-05-14
+CON-00116,Inés Guerrero Martínez,+44 7700 900580,Valencia,Founder Meetup,Meetup,2026-05-24,attended,19,N,2026-05-24
+CON-00117,LUCÍA MUÑOZ PEÑA,(+44) 7700-900-859,Valencia,Startup Weekend,Workshop,2026-05-28,cancelled,79,N,2026-05-28
+CON-00118," Nerea Rodríguez Ortega ",07700 900342,MADRID,Startup Weekend,Workshop,2026-06-11,attended,79,N,2026-06-11
+CON-00119,Íñigo Núñez Ortega,(+44) 7700-900-756,Malaga,Startup Weekend,Workshop,2026-06-14,attended,79,,
+CON-00120,Rubén  Pérez Navarro,(+44) 7700-900-197,Málaga,Startup Weekend,Workshop,2026-07-01,attended,0,,
+CON-00121,Eva Ortega León,07700 900984,Zaragoza,ORBIT Innovation Summit,Conference,2026-07-03,attended,149,Y,2026-07-03
+CON-00122,Diego Méndez Cabrera,+447700900874,Sevilla,Founder Meetup,Meetup,2026-07-03,attended,19,N,2026-07-03
+CON-00123,martina herrera lópez,07700 900585,Valencia,Startup Weekend,Workshop,2026-07-06,no_show,79,Y,2026-07-06
+CON-00124,lorena martínez núñez,07700 900945,Bilbao,Private Founder Dinner,Exclusive,2026-07-08,attended,249,N,2026-07-08
+CON-00125," Víctor Peña Gil ",0044 7700 900 917,Madrid,AI Networking Night,Networking,2026-07-10,attended,29,N,2026-07-10
+CON-00126,Julia Cabrera Marin,(+44) 7700-900-245,Barcelona,Founder Meetup,Meetup,2026-07-14,attended,19,N,2026-07-14
+CON-00127," Diego Martínez Martínez ",+447700900573,Barcelona,Private Founder Dinner,Exclusive,2026-07-22,cancelled,249,N,2026-07-22
+CON-00128,Martina Núñez Cano,0044 7700 900 236,Valencia,Investor Networking Experience,Networking,2026-07-23,attended,199,Y,2026-07-23
+CON-00129,Carmen Prieto Martinez,+447700900912,Sevilla,Startup Weekend,Workshop,2026-08-06,attended,0,,
+CON-00130,LAURA TORRES MARTÍNEZ,+44 7700 900922,Madrid,AI Networking Night,Networking,2026-08-11,attended,29,Y,2026-08-11
+CON-00131,Ángel Medina Garrido,+447700900858,Granada,Founder Meetup,Meetup,2026-08-25,attended,19,Y,2026-08-25
+CON-00132,Laura Álvarez Castro,+44 7700 900101,Bilbao,Startup Weekend,Workshop,2026-08-30,atended,79,N,2026-08-30
+CON-00133,Irene Molina Méndez,(+44) 7700-900-366,MADRID,Startup Weekend,Workshop,2026-08-31,cancelled,0,Y,2026-08-31
+CON-00134,Irene Díaz Núñez,+44 7700 900328,Bilbao,Startup Weekend,Workshop,2026-09-03,attended,0,N,2026-09-03
+CON-00135,Laura Alvarez Castro,+44 7700 900101,Bilbao,Startup Weekend,Workshop,2026-09-16,no_show,79,N,2026-09-16
+CON-00136,INÉS VIDAL ORTEGA,+44 7700 900761,Granada,Private Founder Dinner,Exclusive,2026-09-17,no_show,249,N,2026-09-17
+CON-00137,Ana López Iglesias,0044 7700 900 592,Bilbao,ORBIT Innovation Summit,Conference,2026-09-18,attended,149,Y,2026-09-18
+CON-00138,Angel Fernandez Cortes,+44 7700 900243,Madrid,ORBIT Innovation Summit,Conference,2026-09-25,attended,149,Y,2026-09-25
+CON-00139,Inés Vidal Ortega,+447700900761,Granada,Startup Weekend,Workshop,2026-10-03,attended,79,N,2026-10-03
+CON-00140,Inés Vidal Ortega,+447700900761,Granada,Startup Weekend,Workshop,2026-10-03,attended,79,N,2026-10-03
+CON-00141,Diego Martínez Martínez,+34 000,Barcelona,ORBIT Innovation Summit,Conference,2026-10-06,attended,149,N,2026-10-06
+CON-00142,Celia Castro Rodríguez,(+44) 7700-900-627,MÁLAGA,ORBIT Innovation Summit,Conference,2026-10-06,attended,149,Y,2026-10-06
+CON-00143,Martina León Méndez,07700 900421,Madrid,Private Founder Dinner,Exclusive,2026-10-08,attended,249,Y,2026-10-08
+CON-00144,Carmen Castillo Peña,0044 7700 900 356,Bilbao,Founder Meetup,Meetup,2026-10-09,attended,19,,
+CON-00145,Ana López Iglesias,+447700900592,Bilbao,Private Founder Dinner,Exclusive,2026-10-21,cancelled,249,Y,2026-10-21
+CON-00146,Julia Herrera Gómez,+447700900806,Bilbao,ORBIT Innovation Summit,Conference,2026-10-22,attended,149,N,2026-10-22
+CON-00147,PAULA MARÍN MARTÍNEZ,+34 000,Madrid,AI Networking Night,Networking,2026-10-24,attended,29,Y,2026-10-24
+CON-00148,Beatriz Rodríguez Castillo,12345,Granada,Founder Meetup,Meetup,2026-11-10,attended,19,,
+CON-00149,Diego Méndez Cabrera,+44 7700 900874,Sevilla,Investor Networking Experience,Networking,2026-11-13,attended,0,N,2026-11-13
+CON-00150,Carmen Prieto Martínez,+447700900912,Sevilla,Startup Weekend,Workshop,2026-11-23,attended,79,,

@@ -1,0 +1,401 @@
+academy_record_id,full_name,email,phone,city,record_type,course_name,course_category,registration_date,purchase_date,amount_eur,consent_email,consent_date
+ACA-00001,Ana Castillo Iglesias,ana.castillo@example.net,,Malaga,lead,AI Automation Masterclass,Artificial Intelligence,09/01/2023,,,yes,09/01/2023
+ACA-00002,Alba León León,Alba.leon@example.org,,Barcelona,purchase,AI Fundamentals,Artificial Intelligence,31/01/2023,09/02/2023,49,yes,31/01/2023
+ACA-00003,Nuria Navarro Blanco,nuria.navarro@example.com,+447700900004,BILBAO,purchase,Build Your First Startup,Entrepreneurship,19/02/2023,26/02/2023,199,,
+ACA-00004,Joaquín  Navarro Romero,joaquin.navarro80@example.net,+44 7700 900479,Bilbao,purchase,Digital Business Strategy,Business,2023-02-21,2023-03-01,149,TRUE,21/02/2023
+ACA-00005,Sofía Rodríguez Muñoz,sofia.rodriguez@example.net,+44 7700 900802,"barcelona ",purchase,Data Analytics Bootcamp,Data,28/03/2023,03/04/2023,249,1,28/03/2023
+ACA-00006,Marta Lozano Guerrero,,,"bilbao ",lead,AI Fundamentals,Artificial Intelligence,10/05/2023,,,no,10/05/2023
+ACA-00007,Oscar Lopez Nunez,oscar.lopez@example.net,+44 7700 900527,Sevilla,purchase,Build Your First Startup,Entrepreneurship,16/07/2023,20/07/2023,199,,
+ACA-00008,Óscar  López Núñez,oscar.lopez29@example.org,(+44) 7700-900-527,Sevilla,purchase,No-Code Development,Development,14/07/2023,20/07/2023,89,,
+ACA-00009," Óscar Lozano Díaz ",oscar.lozano21@example.org,0044 7700 900 514,Granada,purchase,Digital Business Strategy,Business,21/07/2023,29/07/2023,149,,
+ACA-00010,Óscar Lozano Díaz,oscar.lozano21@example.org,+44 7700 900514,GRANADA,purchase,AI Automation Masterclass,Artificial Intelligence,01/08/2023,04/08/2023,"129,00",,
+ACA-00011,Alba León León,alba.leon@example.org,,Barcelona,purchase,AI Automation Masterclass,Artificial Intelligence,01/08/2023,08/08/2023,129,yes,01/08/2023
+ACA-00012,Alvaro Rubio Perez,,,Valencia,purchase,Data Analytics Bootcamp,Data,04/08/2023,12/08/2023,249,1,04/08/2023
+ACA-00013,Daniel Cabrera Torres,,07700 900388,Madrid,lead,No-Code Development,Development,01/09/2023,,,Yes,01/09/2023
+ACA-00014,Daniel Cabrera Torres,,07700 900388,Madrid,lead,No-Code Development,Development,01/09/2023,,,Yes,01/09/2023
+ACA-00015,sofía rodríguez muñoz,sofia.rodriguez@example.net,+447700900802,"barcelona ",purchase,Digital Business Strategy,Business,31/08/2023,06/09/2023,"149,00",withdrawn,31/08/2023
+ACA-00016,Daniel Calvo Ramírez,daniel.prieto@example.com,+447700900403,MÁLAGA,purchase,AI Fundamentals,Artificial Intelligence,09/09/2023,17/09/2023,49,No,09/09/2023
+ACA-00017,carmen romero pérez,CARMEN.ROMERO63@EXAMPLE.NET,07700 900355,Bilbao,lead,AI Automation Masterclass,Artificial Intelligence,19/09/2023,,,yes,19/09/2023
+ACA-00018,Daniel  Cabrera Torres,daniel.cabrera@example.org,(+44) 7700-900-388,Madrid,purchase,AI Automation Masterclass,Artificial Intelligence,23/09/2023,30/09/2023,"129,00",Yes,23/09/2023
+ACA-00019,Daniel  Cabrera Torres,daniel.cabrera@example.org,(+44) 7700-900-388,Madrid,purchase,AI Automation Masterclass,Artificial Intelligence,23/09/2023,30/09/2023,"129,00",Yes,23/09/2023
+ACA-00020,Sergio  Torres Herrera,sergio.torres67@example.net,+447700900082,BARCELONA,purchase,Data Analytics Bootcamp,Data,30/09/2023,03/10/2023,"249,00",yes,30/09/2023
+ACA-00021,Tomás Fernández Calvo,Tomas.fernandez81@example.net,,BARCELONA,lead,AI Automation Masterclass,Artificial Intelligence,31/02/2023,,,0,05/10/2023
+ACA-00022,Tomás Fernández Calvo,Tomas.fernandez81@example.net,,BARCELONA,lead,AI Automation Masterclass,Artificial Intelligence,31/02/2023,,,0,05/10/2023
+ACA-00023,Carmen Romero Pérez,carmen.romero63@example.net,+44 7700 900355,Bilbao,purchase,Digital Business Strategy,Business,29/09/2023,05/10/2023,149,TRUE,29/09/2023
+ACA-00024,Victor Guerrero Romero,"  victor.guerrero74@example.org",07700 900593,Málaga,purchase,Data Analytics Bootcamp,Data,06/10/2023,06/10/2023,"249,00",TRUE,06/10/2023
+ACA-00025,Héctor Cano Méndez,hector.cano58@example.org,+447700900507,Sevilla,lead,Build Your First Startup,Entrepreneurship,14/10/2023,,,TRUE,14/10/2023
+ACA-00026,carmen romero pérez,"  carmen.romero63@example.net",+44 7700 900355,Bilbao,purchase,Data Analytics Bootcamp,Data,2023-10-20,2023-10-23,249,1,20/10/2023
+ACA-00027,Elena Álvarez Prieto,elena.alvarez79@example.com,+44 7700 900683,Madrid,purchase,Digital Business Strategy,Business,20/10/2023,23/10/2023,149,,
+ACA-00028,Mario Marín León,mario.marin54@example.net,+447700900055,Sevilla,purchase,AI Automation Masterclass,Artificial Intelligence,15/10/2023,25/10/2023,129,,
+ACA-00029,Inés Cabrera León,ines.cabrera@example.net,+44 7700 900124,Madrid,lead,Data Analytics Bootcamp,Data,28/10/2023,,,Yes,28/10/2023
+ACA-00030,víctor guerrero romero,victor.guerrero74@example.org,+447700900593,"málaga ",purchase,Data Analytics Bootcamp,Data,30/10/2023,30/10/2023,249,Yes,30/10/2023
+ACA-00031,NURIA NAVARRO BLANCO,nuria.navarro@example.com,+447700900004,Bilbao,purchase,Digital Business Strategy,Business,30/10/2023,02/11/2023,149,,
+ACA-00032,Carmen Blanco Castillo,,,Barcelona,purchase,Digital Business Strategy,Business,05/11/2023,05/11/2023,149,Yes,05/11/2023
+ACA-00033,Eva Molina Romero,eva.molina55@example.com,(+44) 7700-900-914,Sevilla,purchase,Data Analytics Bootcamp,Data,31/10/2023,09/11/2023,249,,
+ACA-00034,Ainhoa Garrido Nunez,AINHOA.GARRIDO57@EXAMPLE.NET,,Granada,lead,Data Analytics Bootcamp,Data,17/11/2023,,,No,17/11/2023
+ACA-00035,Carmen Vidal Pérez,carmen.vidal@example.com,+44 7700 900214,"zaragoza ",purchase,Digital Business Strategy,Business,11/11/2023,17/11/2023,149,yes,11/11/2023
+ACA-00036,Héctor Cano Méndez,hector.cano58@example.org,+44 7700 900507,Sevilla,purchase,AI Automation Masterclass,Artificial Intelligence,13/11/2023,21/11/2023,129,yes,13/11/2023
+ACA-00037,HÉCTOR CANO MÉNDEZ,"  hector.cano58@example.org",(+44) 7700-900-507,"sevilla ",purchase,No-Code Development,Development,15/11/2023,25/11/2023,89,yes,15/11/2023
+ACA-00038,Raúl Herrera Gil,raul.herrera6@example.org,07700 900270,Valencia,purchase,Build Your First Startup,Entrepreneurship,20/11/2023,25/11/2023,"199,00",yes,20/11/2023
+ACA-00039,Raúl Herrera Gil,raul.herrera6@example.org,07700 900270,Valencia,purchase,Build Your First Startup,Entrepreneurship,20/11/2023,25/11/2023,"199,00",yes,20/11/2023
+ACA-00040,Cristina Marín Cabrera,cristina.marin75@example.com,+44 7700 900953,Sevilla,lead,AI Fundamentals,Artificial Intelligence,26/11/2023,,,,
+ACA-00041,Sergio Torres Herrera,Sergio.torres67@example.net,+44 7700 900082,BARCELONA,purchase,No-Code Development,Development,19/11/2023,28/11/2023,89,withdrawn,19/11/2023
+ACA-00042,SERGIO TORRES HERRERA,sergio.torres@example.net,0044 7700 900 082,Barcelona,purchase,Build Your First Startup,Entrepreneurship,18/11/2023,28/11/2023,"199,00",Yes,18/11/2023
+ACA-00043,Marta Lozano Guerrero,marta.lozano97@example.net,,Bilbao,purchase,AI Automation Masterclass,Artificial Intelligence,25/11/2023,28/11/2023,129,FALSE,25/11/2023
+ACA-00044,Carmen Sánchez Prieto,carmen.sanchez40@example.net,07700 900142,Zaragoza,lead,Build Your First Startup,Entrepreneurship,01/12/2023,,,FALSE,01/12/2023
+ACA-00045,María López Cano,Maria.lopez@example.net,,Madrid,purchase,Build Your First Startup,Entrepreneurship,16/12/2023,16/12/2023,199,FALSE,16/12/2023
+ACA-00046," Joaquín Navarro Romero ",joaquin.navarro80@example.net,+44 7700 900479,Bilbao,purchase,No-Code Development,Development,22/12/2023,22/12/2023,89,yes,22/12/2023
+ACA-00047," Martina Marín Muñoz ",martina.marin@example.net,,Zaragoza,lead,Digital Business Strategy,Business,28/12/2023,,,1,28/12/2023
+ACA-00048,Ana Castillo Iglesias,ana.castillo@example.net,,Málaga,purchase,No-Code Development,Development,22/12/2023,30/12/2023,89,Yes,22/12/2023
+ACA-00049,Marta Medina Serrano,Marta.medina91@example.net,(+44) 7700-900-071,Málaga,purchase,AI Automation Masterclass,Artificial Intelligence,05/01/2024,07/01/2024,"129,00",1,05/01/2024
+ACA-00050,Carmen  Blanco Castillo,,,"barcelona ",purchase,AI Fundamentals,Artificial Intelligence,15/01/2024,15/01/2024,49,1,15/01/2024
+ACA-00051," Álvaro Rubio Pérez ",,,Valencia,purchase,Data Analytics Bootcamp,Data,20/01/2024,26/01/2024,249,Yes,20/01/2024
+ACA-00052,Victor Calvo Cabrera,VICTOR.CALVO@EXAMPLE.ORG,,Granada,lead,AI Automation Masterclass,Artificial Intelligence,29/01/2024,,,1,29/01/2024
+ACA-00053,ANDRÉS CORTÉS NÚÑEZ,"  andres.cortes10@example.com",0044 7700 900 216,BILBAO,lead,No-Code Development,Development,2024-02-07,,,,
+ACA-00054,Raúl Herrera Gil,RAUL.HERRERA6@EXAMPLE.ORG,(+44) 7700-900-270,Valencia,purchase,AI Fundamentals,Artificial Intelligence,31/01/2024,08/02/2024,49,Yes,31/01/2024
+ACA-00055,Samuel Méndez Martínez,SAMUEL.MENDEZ@EXAMPLE.COM,+44 7700 900114,"madrid ",purchase,AI Fundamentals,Artificial Intelligence,08/02/2024,17/02/2024,49,TRUE,08/02/2024
+ACA-00056,Martina Marín Muñoz,,,ZARAGOZA,purchase,AI Automation Masterclass,Artificial Intelligence,14/02/2024,21/02/2024,129,1,14/02/2024
+ACA-00057," Mario Marín León ",mario.marin54@example.net,07700 900055,Sevilla,purchase,AI Automation Masterclass,Artificial Intelligence,06/03/2024,10/03/2024,"129,00",,
+ACA-00058,rubén ortega cano,ruben.ortega41@example.org,,Granada,lead,AI Automation Masterclass,Artificial Intelligence,26/03/2024,,,yes,26/03/2024
+ACA-00059,Laura Herrera Gómez,laura.herrera9@example.org,+44 7700 900008,Granada,lead,No-Code Development,Development,28/03/2024,,,TRUE,28/03/2024
+ACA-00060,Enrique Serrano Guerrero,ENRIQUE.SERRANO@EXAMPLE.NET,+44 7700 900405,MÁLAGA,purchase,AI Automation Masterclass,Artificial Intelligence,30/03/2024,02/04/2024,129,1,30/03/2024
+ACA-00061,Diego Núñez Garrido,diego.nunez@example.net,,Sevilla,purchase,Build Your First Startup,Entrepreneurship,23/04/2024,28/04/2024,199,yes,23/04/2024
+ACA-00062,Óscar Lozano Ramírez,oscar.lozano51@example.com,(+44) 7700-900-941,Barcelona,lead,Data Analytics Bootcamp,Data,2024-05-01,,,yes,01/05/2024
+ACA-00063,oscar lozano ramirez,Oscar.lozano@example.org,+44 7700 900941,Barcelona,purchase,AI Fundamentals,Artificial Intelligence,28/04/2024,01/05/2024,49,yes,28/04/2024
+ACA-00064,Inés Calvo Iglesias,ines.calvo88@example.net,+44 7700 900826,Valencia,purchase,Build Your First Startup,Entrepreneurship,06/06/2024,11/06/2024,"199,00",no,06/06/2024
+ACA-00065,Sergio Ortega Pérez,Sergio.ortega@example.com,7700 90012,Sevilla,lead,Build Your First Startup,Entrepreneurship,23/06/2024,,,1,23/06/2024
+ACA-00066,Diego Núñez Garrido,diego.nunez@example.net,,"sevilla ",purchase,AI Automation Masterclass,Artificial Intelligence,18/06/2024,24/06/2024,"129,00",yes,18/06/2024
+ACA-00067,SAMUEL GÓMEZ ÁLVAREZ,Samuel.gomez69@example.net,0044 7700 900 529,Málaga,lead,AI Automation Masterclass,Artificial Intelligence,31/02/2024,,,1,27/06/2024
+ACA-00068,Enrique Serrano Guerrero,enrique.serrano@example.net,07700 900405,Málaga,purchase,AI Fundamentals,Artificial Intelligence,2024-07-08,2024-07-16,49,Yes,08/07/2024
+ACA-00069,CELIA DÍAZ FERNÁNDEZ,celia.diaz77@example.org,+44 7700 900318,Madrid,purchase,AI Automation Masterclass,Artificial Intelligence,16/07/2024,17/07/2024,N/A,Yes,16/07/2024
+ACA-00070,Gonzalo Herrera Torres,gonzalo.herrera@example.org,(+44) 7700-900-174,Valencia,purchase,Data Analytics Bootcamp,Data,15/07/2024,22/07/2024,"249,00",,
+ACA-00071,Rocío Méndez Rodríguez,rocio.mendez55@example.com,07700 900757,Zaragoza,lead,Build Your First Startup,Entrepreneurship,23/07/2024,,,No,23/07/2024
+ACA-00072,Carmen Sánchez Prieto,carmen.sanchez40@example.net,+44 7700 900142,Zaragoza,purchase,Digital Business Strategy,Business,29/07/2024,30/07/2024,149,no,29/07/2024
+ACA-00073,MARTA LOZANO GUERRERO,marta.lozano97@example.net,,BILBAO,purchase,No-Code Development,Development,08/08/2024,10/08/2024,89,FALSE,08/08/2024
+ACA-00074,Inés Calvo Iglesias,"  ines.calvo88@example.net",07700 900826,Valencia,purchase,Digital Business Strategy,Business,13/08/2024,17/08/2024,"149,00",no,13/08/2024
+ACA-00075,NEREA CASTILLO ROMERO,nerea.castillo54@example.com,+44 7700 900827,Madrid,lead,AI Fundamentals,Artificial Intelligence,21/08/2024,,,no,21/08/2024
+ACA-00076,Javier Gómez Sánchez,javier.gomez80@example.com,07700 900060,Barcelona,purchase,AI Automation Masterclass,Artificial Intelligence,19/08/2024,24/08/2024,"129,00",Yes,19/08/2024
+ACA-00077," Inés García Herrera ",ines.garcia52@example.org,+44 7700 900870,Valencia,lead,Data Analytics Bootcamp,Data,20/09/2024,,,0,20/09/2024
+ACA-00078,Eva Molina Romero,Eva.molina55@example.com,+447700900914,Sevilla,purchase,Data Analytics Bootcamp,Data,29/09/2024,09/10/2024,249,,
+ACA-00079,Nuria Fernández Muñoz,nuria.fernandez@example.org,+44 7700 900614,Valencia,purchase,AI Automation Masterclass,Artificial Intelligence,10/10/2024,11/10/2024,"129,00",TRUE,10/10/2024
+ACA-00080,AINHOA LOZANO GARRIDO,"ainhoa.lozano@example.com ",0044 7700 900 824,Madrid,purchase,Build Your First Startup,Entrepreneurship,16/10/2024,21/10/2024,199,yes,16/10/2024
+ACA-00081,Gonzalo Ortega Rubio,gonzalo.ortega93@example.com,07700 900935,Sevilla,lead,AI Fundamentals,Artificial Intelligence,28/10/2024,,,TRUE,28/10/2024
+ACA-00082,Samuel Ramírez Marín,"samuel.ramirez4@example.org ",(+44) 7700-900-966,Madrid,purchase,Data Analytics Bootcamp,Data,29/10/2024,04/11/2024,249,TRUE,29/10/2024
+ACA-00083,Javier Gómez Sánchez,JAVIER.GOMEZ80@EXAMPLE.COM,0044 7700 900 060,Barcelona,purchase,AI Automation Masterclass,Artificial Intelligence,01/11/2024,04/11/2024,"129,00",TRUE,01/11/2024
+ACA-00084,CARMEN SERRANO GARCÍA,Carmen.serrano10@example.net,(+44) 7700-900-970,Madrid,purchase,No-Code Development,Development,2024-10-31,2024-11-10,"89,00",1,31/10/2024
+ACA-00085,Javier Molina Vidal,javier.molina2@example.net,,Granada,lead,No-Code Development,Development,02/12/2024,,,TRUE,02/12/2024
+ACA-00086,Mario Rubio Lozano,mario.rubio@example.net,07700 900967,Málaga,purchase,No-Code Development,Development,08/12/2024,13/12/2024,89,No,08/12/2024
+ACA-00087,rocío torres gil,,,BARCELONA,lead,Data Analytics Bootcamp,Data,25/12/2024,,,yes,25/12/2024
+ACA-00088,carmen serrano garcía,carmen.serrano10@example.net,+44 7700 900970,Madrid,purchase,Data Analytics Bootcamp,Data,23/12/2024,31/12/2024,249,withdrawn,23/12/2024
+ACA-00089,JAVIER GARRIDO VIDAL,javier.garrido32@example.net,07700 900281,Madrid,purchase,Digital Business Strategy,Business,31/12/2024,04/01/2025,149,TRUE,31/12/2024
+ACA-00090,Carmen Castro Rubio,carmen.castro@example.net,,Málaga,purchase,Data Analytics Bootcamp,Data,08/01/2025,09/01/2025,249,Yes,08/01/2025
+ACA-00091,Alba Blanco Torres,Alba.blanco83@example.net,+44 7700 900788,Madrid,purchase,AI Automation Masterclass,Artificial Intelligence,05/01/2025,12/01/2025,129,Yes,05/01/2025
+ACA-00092,Nuria Rodriguez Pena,,,Barcelona,lead,Digital Business Strategy,Business,17/01/2025,,,yes,17/01/2025
+ACA-00093,Javier Gómez Sánchez,javier.gomez80@example.com,+447700900060,BARCELONA,purchase,Data Analytics Bootcamp,Data,15/01/2025,24/01/2025,249,yes,15/01/2025
+ACA-00094,Mario Ortega Blanco,mario.ortega@example.com,07700 900999,Zaragoza,purchase,Digital Business Strategy,Business,25/01/2025,28/01/2025,149,yes,25/01/2025
+ACA-00095,Julia Romero Garrido,julia.romero9@example.net,+44 7700 900750,Barcelona,purchase,Digital Business Strategy,Business,18/01/2025,28/01/2025,149,no,18/01/2025
+ACA-00096,Rocío Torres Gil,rocio.torres59@example.net,,Barcelona,purchase,AI Fundamentals,Artificial Intelligence,23/01/2025,01/02/2025,"49,00",Yes,23/01/2025
+ACA-00097,álvaro vidal peña,alvaro.vidal66@example.net,,Zaragoza,purchase,AI Automation Masterclass,Artificial Intelligence,04/02/2025,04/02/2025,"129,00",,
+ACA-00098,AINHOA RAMÍREZ RODRÍGUEZ,ainhoa.ramirez@example.com,(+44) 7700-900-434,Madrid,lead,Data Analytics Bootcamp,Data,05/02/2025,,,Yes,05/02/2025
+ACA-00099,AINHOA LOZANO GARRIDO,ainhoa.lozano@example.com,+44 7700 900824,Madrid,purchase,Digital Business Strategy,Business,04/02/2025,06/02/2025,149,yes,04/02/2025
+ACA-00100,Álvaro Lozano Marín,alvaro.lozano@example.org,+44 7700 900119,Valencia,lead,No-Code Development,Development,10/02/2025,,,yes,10/02/2025
+ACA-00101," Marta Pérez Muñoz ","marta.perez@example.org ",,MADRID,lead,AI Automation Masterclass,Artificial Intelligence,24/02/2025,,,1,24/02/2025
+ACA-00102,Cristina Núñez Gómez,"cristina.nunez@example.com ",,Málaga,purchase,Data Analytics Bootcamp,Data,19/02/2025,26/02/2025,"249,00",1,19/02/2025
+ACA-00103,Alba  Ortega Ortega,ALBA.ORTEGA45@EXAMPLE.COM,+44 7700 900251,BARCELONA,purchase,AI Automation Masterclass,Artificial Intelligence,27/02/2025,27/02/2025,129,0,27/02/2025
+ACA-00104,Martina Cortés Herrera,martina.cortes@example.com,07700 900885,Madrid,lead,Digital Business Strategy,Business,10/03/2025,,,,
+ACA-00105,Gonzalo Cabrera Gil,,+447700900208,Zaragoza,lead,Digital Business Strategy,Business,10/03/2025,,,yes,10/03/2025
+ACA-00106,Celia  Castro Rodríguez,CELIA.CASTRO36@EXAMPLE.ORG,07700 900627,Málaga,purchase,Build Your First Startup,Entrepreneurship,11/03/2025,18/03/2025,199,yes,11/03/2025
+ACA-00107,daniel cabrera torres,,07700 900388,Madrid,purchase,Digital Business Strategy,Business,17/03/2025,19/03/2025,149,Yes,17/03/2025
+ACA-00108,Daniel León Calvo,daniel.leon96@example.com,+44 7700 900591,Valencia,purchase,Data Analytics Bootcamp,Data,20/03/2025,22/03/2025,249,no,20/03/2025
+ACA-00109,GONZALO HERRERA TORRES,GONZALO.HERRERA@EXAMPLE.ORG,07700 900174,Valencia,purchase,No-Code Development,Development,2025-03-16,2025-03-26,89,,
+ACA-00110,Lorena García Blanco,lorena.garcia@example.net,+44 7700 900417,Valencia,purchase,AI Automation Masterclass,Artificial Intelligence,21/03/2025,26/03/2025,129,yes,21/03/2025
+ACA-00111,Daniel León Calvo,daniel.leon96@example.com,(+44) 7700-900-591,Valencia,purchase,Digital Business Strategy,Business,18/03/2025,28/03/2025,"149,00",No,18/03/2025
+ACA-00112,Carmen Navarro Sánchez,carmen.navarro32@example.org,07700 900416,Granada,lead,Build Your First Startup,Entrepreneurship,31/03/2025,,,,
+ACA-00113,José Torres García,Jose.torres12@example.com,,Valencia,lead,Data Analytics Bootcamp,Data,31/03/2025,,,No,31/03/2025
+ACA-00114,Martina Marín Muñoz,Martina.marin@example.net,,Zaragoza,purchase,Build Your First Startup,Entrepreneurship,30/03/2025,01/04/2025,tbc,1,30/03/2025
+ACA-00115,diego guerrero martínez,"diego.guerrero55@example.com ",,"madrid ",lead,Data Analytics Bootcamp,Data,01/04/2025,,,TRUE,01/04/2025
+ACA-00116,Paula López Martínez,paula.lopez51@example.net,0044 7700 900 301,Madrid,purchase,Digital Business Strategy,Business,27/03/2025,03/04/2025,"149,00",yes,27/03/2025
+ACA-00117,Javier Garrido Vidal,javier.garrido32@example.net,+447700900281,Madrid,purchase,Build Your First Startup,Entrepreneurship,03/04/2025,05/04/2025,199,yes,03/04/2025
+ACA-00118,José Rubio Castillo,jose.rubio@example.com,,Bilbao,lead,AI Fundamentals,Artificial Intelligence,13/04/2025,,,TRUE,13/04/2025
+ACA-00119,JAVIER GÓMEZ SÁNCHEZ,javier.gomez80@example.com,+44 7700 900060,Barcelona,purchase,Digital Business Strategy,Business,10/04/2025,18/04/2025,"149,00",1,10/04/2025
+ACA-00120," Rocío Torres Gil ",,,Barcelona,purchase,Data Analytics Bootcamp,Data,19/04/2025,19/04/2025,249,Yes,19/04/2025
+ACA-00121,javier martínez serrano,Javier.martinez89@example.org,,Madrid,purchase,AI Automation Masterclass,Artificial Intelligence,15/04/2025,20/04/2025,"129,00",1,15/04/2025
+ACA-00122,maría ramírez cortés,maria.ramirez@example.com,+447700900535,Bilbao,lead,No-Code Development,Development,22/04/2025,,,no,22/04/2025
+ACA-00123,Eva Ortega León,eva.ortega32@example.org,+44 7700 900984,ZARAGOZA,purchase,AI Automation Masterclass,Artificial Intelligence,22/04/2025,26/04/2025,129,1,22/04/2025
+ACA-00124,José Castillo Herrera,jose.castillo@example.net,+44 7700 900349,Barcelona,purchase,Data Analytics Bootcamp,Data,22/04/2025,01/05/2025,249,TRUE,22/04/2025
+ACA-00125,Nuria Fernández Muñoz,jose.prieto96@example.com,0044 7700 900 272,Valencia,purchase,Build Your First Startup,Entrepreneurship,29/04/2025,02/05/2025,199,,
+ACA-00126,Lorena Martínez Núñez,lorena.martinez@example.com,07700 900945,Bilbao,purchase,Digital Business Strategy,Business,26/04/2025,03/05/2025,149,No,26/04/2025
+ACA-00127,Inés Cano Ortega,irene.lozano@example.org,+44 7700 900131,Zaragoza,purchase,Digital Business Strategy,Business,02/05/2025,04/05/2025,"149,00",No,02/05/2025
+ACA-00128,iván méndez garcía,ivan.mendez73@example.com,(+44) 7700-900-209,Madrid,purchase,No-Code Development,Development,03/05/2025,11/05/2025,"89,00",,
+ACA-00129,beatriz díaz pérez,,,Granada,lead,Digital Business Strategy,Business,12/05/2025,,,TRUE,12/05/2025
+ACA-00130,Álvaro Cortés Cortés,,07700 900620,Zaragoza,purchase,No-Code Development,Development,12/05/2025,13/05/2025,89,1,12/05/2025
+ACA-00131,Carmen Navarro Sanchez,carmen.navarro32@example.org,0044 7700 900 416,Granada,purchase,Digital Business Strategy,Business,15/05/2025,16/05/2025,149,,
+ACA-00132," Joaquín Vidal Rodríguez ",joaquin.vidal60@example.com,,Barcelona,purchase,Build Your First Startup,Entrepreneurship,18/05/2025,19/05/2025,"199,00",1,18/05/2025
+ACA-00133,Cristina Medina Ramírez,cristina.medina85@example.net,(+44) 7700-900-226,Bilbao,purchase,AI Automation Masterclass,Artificial Intelligence,2025-05-20,2025-05-23,129,yes,20/05/2025
+ACA-00134,Cristina Medina Ramírez,"  cristina.medina85@example.net",(+44) 7700-900-226,Bilbao,purchase,Digital Business Strategy,Business,21/05/2025,28/05/2025,149,TRUE,21/05/2025
+ACA-00135,Irene  Vidal Martínez,Irene.vidal49@example.org,0044 7700 900 574,Valencia,purchase,AI Fundamentals,Artificial Intelligence,2025-05-31,2025-06-04,49,TRUE,31/05/2025
+ACA-00136,Héctor Martínez Cortés,"  hector.martinez46@example.org",(+44) 7700-900-276,Zaragoza,purchase,Build Your First Startup,Entrepreneurship,26/05/2025,05/06/2025,199,TRUE,26/05/2025
+ACA-00137," Joaquín Calvo Fernández ",joaquin.calvo98@example.org,(+44) 7700-900-230,GRANADA,lead,No-Code Development,Development,09/06/2025,,,1,09/06/2025
+ACA-00138,diego méndez cabrera,"diego.mendez68@example.org ",+447700900874,Sevilla,lead,AI Automation Masterclass,Artificial Intelligence,10/06/2025,,,1,10/06/2025
+ACA-00139,Nuria Rodríguez Peña,nuria.rodriguez@example.com,,Barcelona,purchase,AI Automation Masterclass,Artificial Intelligence,2025-06-07,2025-06-10,129,TRUE,07/06/2025
+ACA-00140,Mario Rodríguez Herrera,mario.rodriguez@example.org,07700 900793,Barcelona,purchase,Build Your First Startup,Entrepreneurship,07/06/2025,10/06/2025,199,1,07/06/2025
+ACA-00141,María Gómez Cortés,MARIA.GOMEZ66@EXAMPLE.NET,+447700900906,BILBAO,purchase,AI Automation Masterclass,Artificial Intelligence,11-06-2025,15-06-2025,129,Yes,11/06/2025
+ACA-00142,Lorena García Blanco,lorena.garcia@example.net,+447700900417,Valencia,purchase,Data Analytics Bootcamp,Data,13/06/2025,20/06/2025,"249,00",1,13/06/2025
+ACA-00143,Javier Garrido Vidal,javier.garrido32@example.net,+44 7700 900281,MADRID,purchase,AI Automation Masterclass,Artificial Intelligence,2025-06-21,2025-06-21,129,yes,21/06/2025
+ACA-00144,Carmen Navarro Sánchez,carmen.navarro32@example.org,0044 7700 900 416,Granada,purchase,No-Code Development,Development,25/06/2025,25/06/2025,89,,
+ACA-00145,Javier  Cortés Torres,"  javier.cortes42@example.com",,"madrid ",purchase,Digital Business Strategy,Business,25/06/2025,01/07/2025,149,1,25/06/2025
+ACA-00146,Elena Gómez León,,0044 7700 900 352,Zaragoza,lead,No-Code Development,Development,08/07/2025,,,No,08/07/2025
+ACA-00147,Rocio Nunez Mendez,ROCIO.NUNEZ@EXAMPLE.COM,07700 900097,Málaga,purchase,AI Automation Masterclass,Artificial Intelligence,04/07/2025,11/07/2025,129,Yes,04/07/2025
+ACA-00148,Javier Gómez Sánchez,"javier.gomez80@example.com ",07700 900060,Barcelona,purchase,Build Your First Startup,Entrepreneurship,20/07/2025,23/07/2025,199,TRUE,20/07/2025
+ACA-00149,Álvaro Cortés Cortés,,+44 7700 900620,Zaragoza,purchase,Build Your First Startup,Entrepreneurship,16/07/2025,25/07/2025,199,yes,16/07/2025
+ACA-00150,Celia Castro Rodríguez,celia.castro36@example.org,07700 900627,Málaga,purchase,Data Analytics Bootcamp,Data,26/07/2025,27/07/2025,249,yes,26/07/2025
+ACA-00151,Nerea Rodríguez Ortega,nerea.rodriguez21@example.com,+447700900342,Madrid,purchase,Data Analytics Bootcamp,Data,29/07/2025,04/08/2025,249,FALSE,29/07/2025
+ACA-00152,Iván Méndez García,ivan.mendez73@example.com,+447700900209,"madrid ",purchase,AI Fundamentals,Artificial Intelligence,31/07/2025,07/08/2025,"49,00",,
+ACA-00153,Inés  Calvo Iglesias,ines.calvo88@example.net,+447700900826,Valencia,purchase,Data Analytics Bootcamp,Data,31/07/2025,09/08/2025,249,No,31/07/2025
+ACA-00154,Javier Peña Castillo,javier.pena74@example.org,0044 7700 900 830,Sevilla,purchase,Digital Business Strategy,Business,11-08-2025,11-08-2025,149,no,11/08/2025
+ACA-00155,Sofia Pena Cabrera,SOFIA.PENA@EXAMPLE.ORG,+44 7700 900457,Madrid,purchase,AI Automation Masterclass,Artificial Intelligence,03/08/2025,11/08/2025,129,no,03/08/2025
+ACA-00156,Sofía  Peña Cabrera,sofia.pena30@example.net,0044 7700 900 457,Madrid,purchase,AI Automation Masterclass,Artificial Intelligence,03/08/2025,11/08/2025,129,Yes,03/08/2025
+ACA-00157,Oscar Gil Lopez,oscar.gil60@example.net,07700 900029,Madrid,purchase,Digital Business Strategy,Business,10/08/2025,17/08/2025,149,Yes,10/08/2025
+ACA-00158,Lorena Martínez Núñez,lorena.martinez@example.com,+447700900945,Bilbao,purchase,Digital Business Strategy,Business,20/08/2025,26/08/2025,"149,00",No,20/08/2025
+ACA-00159,Inés Núñez Rubio,ines.nunez68@example.net,(+44) 7700-900-253,Zaragoza,lead,No-Code Development,Development,30/08/2025,,,,
+ACA-00160,Claudia Rodríguez Fernández,claudia.rodriguez64@example.net,,ZARAGOZA,lead,Data Analytics Bootcamp,Data,07/09/2025,,,0,07/09/2025
+ACA-00161,Paula López Martínez,"paula.lopez51@example.net ",(+44) 7700-900-301,Madrid,purchase,Build Your First Startup,Entrepreneurship,04-09-2025,08-09-2025,199,1,04/09/2025
+ACA-00162,Paula Lopez Martinez,paula.lopez33@example.com,(+44) 7700-900-301,"madrid ",purchase,Digital Business Strategy,Business,31/08/2025,08/09/2025,149,TRUE,31/08/2025
+ACA-00163,Ángel Rodríguez Peña,"  angel.rodriguez92@example.com",+44 7700 900882,Sevilla,lead,Build Your First Startup,Entrepreneurship,13/09/2025,,,yes,13/09/2025
+ACA-00164,Angel Medina Rodriguez,angel.medina@example.com,0044 7700 900 711,Madrid,lead,Build Your First Startup,Entrepreneurship,19/09/2025,,,Yes,19/09/2025
+ACA-00165,Gonzalo Sánchez Ramírez,"gonzalo.sanchez@example.net ",0044 7700 900 911,Málaga,lead,Data Analytics Bootcamp,Data,24/09/2025,,,yes,24/09/2025
+ACA-00166,Martina Romero Muñoz,Martina.romero@example.org,7700 90012,Madrid,lead,AI Automation Masterclass,Artificial Intelligence,25/09/2025,,,Yes,25/09/2025
+ACA-00167,Lucía Muñoz Peña,lucia.munoz@example.com,07700 900859,Valencia,purchase,Data Analytics Bootcamp,Data,2025-09-27,2025-09-28,249,yes,27/09/2025
+ACA-00168,Gonzalo Cabrera Gil,"  gonzalo.cabrera@example.org",+44 7700 900208,ZARAGOZA,purchase,Data Analytics Bootcamp,Data,01/10/2025,01/10/2025,249,Yes,01/10/2025
+ACA-00169,javier garrido vidal,javier.garrido32@example.net,+44 7700 900281,MADRID,purchase,AI Automation Masterclass,Artificial Intelligence,30/09/2025,01/10/2025,"129,00",Yes,30/09/2025
+ACA-00170,íñigo sánchez peña,inigo.sanchez69@example.org,0044 7700 900 065,Zaragoza,purchase,No-Code Development,Development,24/09/2025,03/10/2025,"89,00",1,24/09/2025
+ACA-00171,Sergio Cabrera Rubio,sergio.cabrera@example.org,(+44) 7700-900-024,Bilbao,purchase,Data Analytics Bootcamp,Data,02/10/2025,04/10/2025,249,FALSE,02/10/2025
+ACA-00172,Víctor Lozano Serrano,VICTOR.LEON86@EXAMPLE.COM,+44 7700 900493,Madrid,purchase,Digital Business Strategy,Business,06/10/2025,08/10/2025,149,1,06/10/2025
+ACA-00173,inés calvo iglesias,"ines.calvo88@example.net ",07700 900826,VALENCIA,purchase,AI Automation Masterclass,Artificial Intelligence,05/10/2025,10/10/2025,129,0,05/10/2025
+ACA-00174,Marta León Calvo,MARTA.LEON@EXAMPLE.ORG,+447700900755,Madrid,lead,Digital Business Strategy,Business,21/10/2025,,,TRUE,21/10/2025
+ACA-00175,Paula Torres Leon,"  paula.torres@example.org",+447700900435,Zaragoza,lead,AI Automation Masterclass,Artificial Intelligence,2025-10-26,,,yes,26/10/2025
+ACA-00176,Samuel Romero Ortega,samuel.romero@example.net,+44 7700 900046,Madrid,purchase,Digital Business Strategy,Business,29/10/2025,03/11/2025,149,,
+ACA-00177,Javier Molina Vidal,javier.molina2@example.net,,Granada,purchase,AI Automation Masterclass,Artificial Intelligence,02/11/2025,05/11/2025,-129,Yes,02/11/2025
+ACA-00178,Lucía  Muñoz Peña,"lucia.munoz@example.com ",+44 7700 900859,"valencia ",purchase,Data Analytics Bootcamp,Data,04/11/2025,07/11/2025,249,1,04/11/2025
+ACA-00179,Lorena Martínez Núñez,lorena.martinez@example.com,+447700900945,BILBAO,purchase,Build Your First Startup,Entrepreneurship,30/10/2025,08/11/2025,199,No,30/10/2025
+ACA-00180,Raul Lopez Rodriguez,"  raul.lopez@example.net",07700 900867,"zaragoza ",lead,Data Analytics Bootcamp,Data,11/11/2025,,,1,11/11/2025
+ACA-00181,ÍÑIGO RUBIO HERRERA,"inigo.rubio40@example.org ",,Madrid,lead,Data Analytics Bootcamp,Data,13/11/2025,,,1,13/11/2025
+ACA-00182,Sofia Herrera Calvo,sofia.herrera@example.com,+44 7700 900440,Madrid,purchase,Build Your First Startup,Entrepreneurship,07/11/2025,15/11/2025,199,1,07/11/2025
+ACA-00183,Irene Vidal Martínez,IRENE.VIDAL49@EXAMPLE.ORG,+447700900574,Valencia,purchase,No-Code Development,Development,08/11/2025,17/11/2025,89,TRUE,08/11/2025
+ACA-00184,eva herrera peña,eva.herrera@example.org,+44 7700 900915,Madrid,lead,AI Fundamentals,Artificial Intelligence,19/11/2025,,,1,19/11/2025
+ACA-00185,María Gómez Garrido,maria.gomez@example.com,0044 7700 900 456,Bilbao,purchase,Build Your First Startup,Entrepreneurship,15/11/2025,21/11/2025,199,0,15/11/2025
+ACA-00186,celia cortés díaz,celia.cortes@example.org,+44 1234,Granada,lead,No-Code Development,Development,22/11/2025,,,1,22/11/2025
+ACA-00187,Marcos Herrera Ramírez,MARCOS.HERRERA5@EXAMPLE.COM,(+44) 7700-900-809,Madrid,lead,Data Analytics Bootcamp,Data,23/11/2025,,,1,23/11/2025
+ACA-00188,Íñigo Vidal Martínez,inigo.vidal84@example.net,+44 7700 900488,Málaga,purchase,No-Code Development,Development,24/11/2025,25/11/2025,"89,00",FALSE,24/11/2025
+ACA-00189,Claudia  Cano Iglesias,CLAUDIA.CANO@EXAMPLE.ORG,,Valencia,lead,Digital Business Strategy,Business,25/11/2025,,,TRUE,25/11/2025
+ACA-00190,Claudia  Cano Iglesias,CLAUDIA.CANO@EXAMPLE.ORG,,Valencia,lead,Digital Business Strategy,Business,25/11/2025,,,TRUE,25/11/2025
+ACA-00191,Joaquin Ortega Medina,joaquin.ortega@example.com,+447700900700,MADRID,lead,Build Your First Startup,Entrepreneurship,27/11/2025,,,yes,27/11/2025
+ACA-00192,Joaquín  Ortega Medina,"  joaquin.ortega24@example.net",07700 900700,Madrid,purchase,No-Code Development,Development,18/11/2025,27/11/2025,89,TRUE,18/11/2025
+ACA-00193,Víctor Castillo Cortés,victor.castillo@example.com,,Madrid,purchase,No-Code Development,Development,29/11/2025,03/12/2025,89,1,29/11/2025
+ACA-00194,Marta Gil Gil,marta.gil50@example.org,,Bilbao,purchase,No-Code Development,Development,07/12/2025,08/12/2025,"89,00",TRUE,07/12/2025
+ACA-00195,Mario Rodríguez Herrera,mario.rodriguez@example.org,+44 7700 900793,Barcelona,purchase,Build Your First Startup,Entrepreneurship,02/12/2025,12/12/2025,199,1,02/12/2025
+ACA-00196,rubén lozano cabrera,ruben.lozano54@example.net,7700 90012,Sevilla,lead,AI Automation Masterclass,Artificial Intelligence,12/12/2025,,,No,12/12/2025
+ACA-00197,LUCÍA MUÑOZ PEÑA,Lucia.munoz@example.com,+44 7700 900859,Valencia,purchase,Build Your First Startup,Entrepreneurship,08/12/2025,14/12/2025,199,TRUE,08/12/2025
+ACA-00198,Javier Gómez Sánchez,javier.gomez80@example.com,0044 7700 900 060,Barcelona,purchase,AI Automation Masterclass,Artificial Intelligence,14/12/2025,21/12/2025,129,Yes,14/12/2025
+ACA-00199,Laura Lozano Álvarez,laura.lozano86@example.org,,Madrid,lead,Build Your First Startup,Entrepreneurship,23/12/2025,,,0,23/12/2025
+ACA-00200,daniel león calvo,DANIEL.LEON96@EXAMPLE.COM,(+44) 7700-900-591,Valencia,purchase,Digital Business Strategy,Business,20/12/2025,23/12/2025,"149,00",FALSE,20/12/2025
+ACA-00201,Inés Calvo Iglesias,"ines.calvo88@example.net ",+44 7700 900826,Valencia,purchase,Data Analytics Bootcamp,Data,19/12/2025,27/12/2025,"249,00",no,19/12/2025
+ACA-00202,MARIO RUBIO LOZANO,MARIO.RUBIO@EXAMPLE.NET,07700 900967,Málaga,purchase,Digital Business Strategy,Business,23/12/2025,28/12/2025,"149,00",No,23/12/2025
+ACA-00203," Claudia Méndez Guerrero ",claudia.mendez39@example.net,+447700900022,Málaga,lead,Digital Business Strategy,Business,05/01/2026,,,1,05/01/2026
+ACA-00204," Marta Gil Gil ",,,Bilbao,purchase,Build Your First Startup,Entrepreneurship,29/12/2025,05/01/2026,199,withdrawn,29/12/2025
+ACA-00205,Diego Rubio Molina,diego.rubio97@example.com,+447700900575,Barcelona,purchase,AI Automation Masterclass,Artificial Intelligence,30/12/2025,08/01/2026,129,yes,30/12/2025
+ACA-00206,NEREA RODRÍGUEZ ORTEGA,nerea.rodriguez21@example.com,+44 7700 900342,Madrid,purchase,Digital Business Strategy,Business,09/01/2026,10/01/2026,149,FALSE,09/01/2026
+ACA-00207,Adrián Cano León,"adrian.cano72@example.org ",+44 7700 900147,Málaga,purchase,No-Code Development,Development,03/01/2026,11/01/2026,89,1,03/01/2026
+ACA-00208,Javier Garrido Vidal,javier.garrido32@example.net,+44 7700 900281,Madrid,purchase,AI Automation Masterclass,Artificial Intelligence,21/01/2026,23/01/2026,129,1,21/01/2026
+ACA-00209,Inés Calvo Iglesias,ines.calvo88@example.net,+447700900826,Valencia,purchase,Data Analytics Bootcamp,Data,26/01/2026,01/02/2026,249,FALSE,26/01/2026
+ACA-00210,Rubén García Cano,ruben.garcia@example.net,,"madrid ",lead,Data Analytics Bootcamp,Data,2026-02-01,,,Yes,01/02/2026
+ACA-00211,Lorena Martinez Nunez,"  lorena.martinez@example.com",(+44) 7700-900-945,Bilbao,purchase,Build Your First Startup,Entrepreneurship,27/01/2026,06/02/2026,199,No,27/01/2026
+ACA-00212,Lorena Martinez Nunez,"  lorena.martinez@example.com",(+44) 7700-900-945,Bilbao,purchase,Build Your First Startup,Entrepreneurship,27/01/2026,06/02/2026,199,No,27/01/2026
+ACA-00213,Jose Castillo Herrera,Jose.castillo@example.net,07700 900349,Barcelona,purchase,Data Analytics Bootcamp,Data,05/02/2026,06/02/2026,249,TRUE,05/02/2026
+ACA-00214,Héctor Gómez Torres,hector.gomez16@example.net,0044 7700 900 336,Madrid,lead,AI Automation Masterclass,Artificial Intelligence,08/02/2026,,,1,08/02/2026
+ACA-00215,José Castillo Herrera,JOSE.CASTILLO@EXAMPLE.NET,+44 7700 900349,Barcelona,purchase,Digital Business Strategy,Business,06/02/2026,10/02/2026,149,TRUE,06/02/2026
+ACA-00216,Ángel León Cabrera,,0044 7700 900 610,Madrid,purchase,AI Fundamentals,Artificial Intelligence,14/02/2026,14/02/2026,49,TRUE,14/02/2026
+ACA-00217,Cristina Medina Ramirez,cristina.medina85@example.net,+44 7700 900226,BILBAO,purchase,Build Your First Startup,Entrepreneurship,08/02/2026,14/02/2026,199,yes,08/02/2026
+ACA-00218,ANDRÉS RAMÍREZ LÓPEZ,andres.ramirez12@example.com,,Málaga,lead,Build Your First Startup,Entrepreneurship,16/02/2026,,,Yes,16/02/2026
+ACA-00219,ADRIÁN CANO LEÓN,"adrian.cano72@example.org ",+44 7700 900147,Málaga,purchase,No-Code Development,Development,09/02/2026,18/02/2026,89,Yes,09/02/2026
+ACA-00220,Íñigo Castillo Cortés,inigo.castillo36@example.net,+447700900890,Granada,lead,Digital Business Strategy,Business,18/02/2026,,,FALSE,18/02/2026
+ACA-00221,Javier Núñez Cano,javier.nunez43@example.net,+447700900188,Málaga,purchase,No-Code Development,Development,15/02/2026,18/02/2026,89,0,15/02/2026
+ACA-00222,Óscar Gil López,oscar.gil60@example.net,0044 7700 900 029,Madrid,purchase,AI Automation Masterclass,Artificial Intelligence,15/02/2026,19/02/2026,129,Yes,15/02/2026
+ACA-00223," Nerea Rodríguez Ortega ",nerea.rodriguez21@example.com,(+44) 7700-900-342,Madrid,purchase,AI Automation Masterclass,Artificial Intelligence,23/02/2026,04/03/2026,129,No,23/02/2026
+ACA-00224,Óscar Gil López,oscar.gil60@example.net,(+44) 7700-900-029,MADRID,purchase,Digital Business Strategy,Business,05/03/2026,11/03/2026,"149,00",TRUE,05/03/2026
+ACA-00225,Elena Gómez Ortega,elena.gomez88@example.org,+447700900286,Valencia,lead,AI Fundamentals,Artificial Intelligence,23/03/2026,,,no,23/03/2026
+ACA-00226,Lorena Martínez Núñez,lorena.martinez@example.com,0044 7700 900 945,Bilbao,purchase,AI Automation Masterclass,Artificial Intelligence,26/03/2026,26/03/2026,129,No,26/03/2026
+ACA-00227,Javier Nunez Cano,javier.nunez43@example.net,(+44) 7700-900-188,Málaga,purchase,AI Automation Masterclass,Artificial Intelligence,30/03/2026,31/03/2026,129,no,30/03/2026
+ACA-00228," Laura Cortés Navarro ",LAURA.CORTES@EXAMPLE.ORG,+44 7700 900084,Madrid,purchase,AI Automation Masterclass,Artificial Intelligence,29/03/2026,06/04/2026,129,0,29/03/2026
+ACA-00229,Gonzalo Lopez Ramirez,gonzalo.lopez88@example.net,0044 7700 900 519,Zaragoza,purchase,Digital Business Strategy,Business,07/04/2026,09/04/2026,149,no,07/04/2026
+ACA-00230,Alba Calvo Molina,alba.calvo93@example.net,0044 7700 900 533,Madrid,purchase,Data Analytics Bootcamp,Data,11/04/2026,13/04/2026,249,,
+ACA-00231,ELENA GÓMEZ GARCÍA,,,Zaragoza,purchase,Digital Business Strategy,Business,12/04/2026,14/04/2026,"149,00",no,12/04/2026
+ACA-00232,Rubén Fernández Pérez,ruben.fernandez@example.com,(+44) 7700-900-290,Málaga,purchase,Data Analytics Bootcamp,Data,2026-04-14,2026-04-18,249,no,14/04/2026
+ACA-00233," Ana Rubio Rodríguez ",Ana.rubio27@example.com,,Sevilla,lead,Data Analytics Bootcamp,Data,2026-04-21,,,TRUE,21/04/2026
+ACA-00234," Ana Rubio Rodríguez ",Ana.rubio27@example.com,,Sevilla,lead,Data Analytics Bootcamp,Data,2026-04-21,,,TRUE,21/04/2026
+ACA-00235,Alba Prieto Prieto,alba.prieto26@example.com,+44 7700 900502,BARCELONA,lead,Data Analytics Bootcamp,Data,31/02/2026,,,1,21/04/2026
+ACA-00236,Cristina Prieto García,cristina.prieto91@example.com,0044 7700 900 840,VALENCIA,purchase,AI Fundamentals,Artificial Intelligence,13/04/2026,23/04/2026,"49,00",1,13/04/2026
+ACA-00237,Álvaro Herrera Pérez,alvaro.herrera63@example.com,+44 7700 900650,Madrid,purchase,No-Code Development,Development,19/04/2026,29/04/2026,89,,
+ACA-00238,Daniel Díaz García,DANIEL.DIAZ36@EXAMPLE.ORG,0044 7700 900 616,Madrid,purchase,Data Analytics Bootcamp,Data,20/04/2026,29/04/2026,"249,00",TRUE,20/04/2026
+ACA-00239,PAULA CALVO MARÍN,Paula.calvo96@example.org,+447700900560,Madrid,lead,No-Code Development,Development,2026-04-30,,,FALSE,30/04/2026
+ACA-00240,Daniel León Calvo,"  daniel.leon96@example.com",0044 7700 900 591,Valencia,purchase,Build Your First Startup,Entrepreneurship,22/04/2026,30/04/2026,199,no,22/04/2026
+ACA-00241,raúl romero núñez,"raul.romero@example.net ",07700 900171,Madrid,purchase,No-Code Development,Development,24/04/2026,02/05/2026,89,No,24/04/2026
+ACA-00242,Ana Lozano Serrano,ana.lozano60@example.net,+44 7700 900493,Madrid,purchase,AI Automation Masterclass,Artificial Intelligence,03/05/2026,12/05/2026,"129,00",,
+ACA-00243,Inés Guerrero Gil,INES.GUERRERO27@EXAMPLE.ORG,07700 900518,"valencia ",purchase,No-Code Development,Development,05/05/2026,13/05/2026,89,FALSE,05/05/2026
+ACA-00244," Daniel Lozano Romero ",daniel.lozano87@example.org,,Zaragoza,purchase,Build Your First Startup,Entrepreneurship,13/05/2026,17/05/2026,199,FALSE,13/05/2026
+ACA-00245,joaquín vidal garcía,Joaquin.vidal50@example.org,+44 7700 900934,Sevilla,purchase,Build Your First Startup,Entrepreneurship,16/05/2026,23/05/2026,199,,
+ACA-00246,Claudia Peña Marín,CLAUDIA.PENA88@EXAMPLE.NET,07700 900674,Granada,purchase,Digital Business Strategy,Business,16/05/2026,24/05/2026,149,TRUE,16/05/2026
+ACA-00247,Álvaro Navarro Cabrera,Alvaro.navarro23@example.net,0044 7700 900 513,MADRID,lead,Data Analytics Bootcamp,Data,27/05/2026,,,FALSE,27/05/2026
+ACA-00248,Lucía Muñoz Peña,lucia.munoz@example.com,+447700900859,Valencia,purchase,Build Your First Startup,Entrepreneurship,24/05/2026,27/05/2026,199,Yes,24/05/2026
+ACA-00249,Laura Torres Martínez,laura.torres74@example.org,07700 900922,Madrid,lead,AI Fundamentals,Artificial Intelligence,28/05/2026,,,yes,28/05/2026
+ACA-00250,Beatriz Guerrero Herrera,beatriz.guerrero79@example.net,,ZARAGOZA,purchase,No-Code Development,Development,26/05/2026,05/06/2026,89,1,26/05/2026
+ACA-00251,Daniel León Calvo,"daniel.leon96@example.com ",0044 7700 900 591,Valencia,purchase,Digital Business Strategy,Business,2026-05-29,2026-06-05,149,FALSE,29/05/2026
+ACA-00252,Ángel León Cabrera,angel.leon84@example.org,+447700900610,Madrid,purchase,Build Your First Startup,Entrepreneurship,04/06/2026,07/06/2026,199,1,04/06/2026
+ACA-00253,Rubén Cabrera Núñez,"ruben.cabrera60@example.org ",+447700900652,Bilbao,purchase,AI Fundamentals,Artificial Intelligence,31/05/2026,10/06/2026,"49,00",Yes,31/05/2026
+ACA-00254,Beatriz Castillo Ortega,beatriz.castillo@example.com,07700 900062,Bilbao,lead,Digital Business Strategy,Business,11/06/2026,,,yes,11/06/2026
+ACA-00255,Ainhoa Sánchez Molina,ainhoa.sanchez@example.org,07700 900886,Granada,purchase,AI Fundamentals,Artificial Intelligence,13/06/2026,22/06/2026,"49,00",TRUE,13/06/2026
+ACA-00256," Claudia Peña Marín ","  claudia.pena88@example.net",(+44) 7700-900-674,Granada,purchase,Build Your First Startup,Entrepreneurship,19/06/2026,25/06/2026,199,Yes,19/06/2026
+ACA-00257,Alba Iglesias Peña,alba.iglesias@example.net,,Madrid,lead,Data Analytics Bootcamp,Data,01/07/2026,,,TRUE,01/07/2026
+ACA-00258,Jaime Prieto Fernández,jaime.prieto46@example.net,+447700900605,Barcelona,lead,No-Code Development,Development,01/07/2026,,,yes,01/07/2026
+ACA-00259,Jaime Prieto Fernández,jaime.prieto46@example.net,+447700900605,Barcelona,lead,No-Code Development,Development,01/07/2026,,,yes,01/07/2026
+ACA-00260,Alvaro Rodriguez Rubio,Alvaro.rodriguez31@example.com,(+44) 7700-900-723,BARCELONA,purchase,Data Analytics Bootcamp,Data,2026-07-03,2026-07-04,249,Yes,03/07/2026
+ACA-00261,Rocío Fernández Sánchez,"rocio.fernandez@example.com ",07700 900241,Valencia,purchase,Data Analytics Bootcamp,Data,02/07/2026,08/07/2026,249,no,02/07/2026
+ACA-00262,Sofía Rubio Martínez,sofia.rubio11@example.org,000000000,Madrid,purchase,Build Your First Startup,Entrepreneurship,10/07/2026,10/07/2026,199,TRUE,10/07/2026
+ACA-00263," Íñigo Núñez Ortega ",inigo.nunez21@example.net,0044 7700 900 756,MÁLAGA,lead,Build Your First Startup,Entrepreneurship,15/07/2026,,,TRUE,15/07/2026
+ACA-00264,Eva Ortega León,eva.ortega32@example.org,+44 7700 900984,Zaragoza,purchase,Data Analytics Bootcamp,Data,18/07/2026,24/07/2026,249,yes,18/07/2026
+ACA-00265,Irene Díaz Núñez,irene.diaz@example.com,+447700900328,Bilbao,purchase,AI Fundamentals,Artificial Intelligence,23/07/2026,27/07/2026,49,1,23/07/2026
+ACA-00266,Mario Peña Martínez,Mario.pena@example.com,+44 7700 900926,"zaragoza ",purchase,Data Analytics Bootcamp,Data,28/07/2026,28/07/2026,249,yes,28/07/2026
+ACA-00267,EVA ORTEGA LEÓN,"eva.ortega32@example.org ",(+44) 7700-900-984,Zaragoza,purchase,Digital Business Strategy,Business,26/07/2026,28/07/2026,149,Yes,26/07/2026
+ACA-00268,IVÁN MÉNDEZ GARCÍA,jose.gomez@example.net,+447700900983,Madrid,lead,AI Automation Masterclass,Artificial Intelligence,31/07/2026,,,1,31/07/2026
+ACA-00269,Tomas Cano Nunez,tomas.cano75@example.com,07700 900211,Zaragoza,lead,No-Code Development,Development,2026-07-31,,,1,31/07/2026
+ACA-00270,ÁNGEL MEDINA GARRIDO,"angel.medina@example.net ",+44 7700 900858,GRANADA,purchase,Digital Business Strategy,Business,31/07/2026,31/07/2026,149,Yes,31/07/2026
+ACA-00271,Julia Cabrera Marín,julia.cabrera74@example.org,+44 7700 900245,BARCELONA,purchase,Digital Business Strategy,Business,09/08/2026,12/08/2026,"149,00",Yes,09/08/2026
+ACA-00272,Carmen Lozano Torres,Carmen.lozano60@example.net,,Madrid,lead,Digital Business Strategy,Business,12/08/2026,,,,
+ACA-00273,Daniel Marín Gil,daniel.marin@example.com,0044 7700 900 737,Málaga,lead,AI Fundamentals,Artificial Intelligence,14/08/2026,,,1,14/08/2026
+ACA-00274,Irene Guerrero Peña,"irene.guerrero93@example.net ",+447700900308,Zaragoza,purchase,No-Code Development,Development,05/08/2026,15/08/2026,89,1,05/08/2026
+ACA-00275,JOSÉ CASTILLO HERRERA,jose.castillo@example.net,(+44) 7700-900-349,Barcelona,purchase,Digital Business Strategy,Business,08/08/2026,15/08/2026,149,Yes,08/08/2026
+ACA-00276,Joaquín Navarro Cano,JOAQUIN.NAVARRO@EXAMPLE.COM,(+44) 7700-900-359,Bilbao,lead,Build Your First Startup,Entrepreneurship,26/08/2026,,,1,26/08/2026
+ACA-00277,Claudia Ramírez Blanco,claudia.ramirez54@example.org,0044 7700 900 833,Zaragoza,purchase,AI Automation Masterclass,Artificial Intelligence,24/08/2026,28/08/2026,129,Yes,24/08/2026
+ACA-00278,Diego Méndez Díaz,diego.mendez23@example.net,07700 900484,Málaga,purchase,AI Automation Masterclass,Artificial Intelligence,25/08/2026,29/08/2026,129,,
+ACA-00279,nerea rodríguez ortega,Nerea.rodriguez21@example.com,+44 7700 900342,Madrid,purchase,Digital Business Strategy,Business,29/08/2026,29/08/2026,149,0,29/08/2026
+ACA-00280,Rubén López Gómez,ruben.lopez49@example.net,+44 7700 900030,Barcelona,purchase,Build Your First Startup,Entrepreneurship,03/09/2026,04/09/2026,199,,
+ACA-00281," Mario Peña Martínez ",mario.pena@example.com,07700 900926,Zaragoza,purchase,Build Your First Startup,Entrepreneurship,31/08/2026,07/09/2026,199,TRUE,31/08/2026
+ACA-00282,Cristina Medina Ramírez,cristina.medina85@example.net,+447700900226,"bilbao ",purchase,Build Your First Startup,Entrepreneurship,01/09/2026,08/09/2026,"199,00",yes,01/09/2026
+ACA-00283,José Castillo Herrera,jose.castillo@example.net,+447700900349,Barcelona,purchase,Data Analytics Bootcamp,Data,31/08/2026,10/09/2026,249,Yes,31/08/2026
+ACA-00284,Nuria Cortes Gil,Nuria.cortes80@example.org,,Valencia,lead,AI Fundamentals,Artificial Intelligence,2026-09-11,,,1,11/09/2026
+ACA-00285,Eva Ortega Leon,EVA.ORTEGA32@EXAMPLE.ORG,+44 7700 900984,Zaragoza,purchase,AI Automation Masterclass,Artificial Intelligence,11/09/2026,12/09/2026,129,TRUE,11/09/2026
+ACA-00286,Maria Medina Iglesias,Maria.medina@example.net,(+44) 7700-900-631,Madrid,lead,AI Fundamentals,Artificial Intelligence,14/09/2026,,,,
+ACA-00287,Irene Díaz Núñez,irene.diaz@example.com,07700 900328,Bilbao,purchase,AI Automation Masterclass,Artificial Intelligence,13/09/2026,14/09/2026,129,withdrawn,13/09/2026
+ACA-00288,Cristina Marín Peña,CRISTINA.MARIN88@EXAMPLE.ORG,0044 7700 900 853,Zaragoza,lead,No-Code Development,Development,14/09/2026,,,1,14/09/2026
+ACA-00289,CRISTINA MARÍN PEÑA,cristina.marin31@example.net,0044 7700 900 853,ZARAGOZA,purchase,Build Your First Startup,Entrepreneurship,14/09/2026,14/09/2026,199,FALSE,14/09/2026
+ACA-00290,DANIEL DÍAZ GARCÍA,daniel.diaz36@example.org,+447700900616,Madrid,purchase,No-Code Development,Development,12/09/2026,14/09/2026,tbc,withdrawn,12/09/2026
+ACA-00291,ÍÑIGO MOLINA RUBIO,"  inigo.molina27@example.com",7700 90012,Madrid,purchase,Data Analytics Bootcamp,Data,06/09/2026,14/09/2026,249,No,06/09/2026
+ACA-00292,Andres Guerrero Vidal,andres.guerrero77@example.net,07700 900112,Madrid,lead,Data Analytics Bootcamp,Data,15/09/2026,,,yes,15/09/2026
+ACA-00293,Andrés  Guerrero Vidal,andres.guerrero63@example.com,+447700900112,Madrid,purchase,Build Your First Startup,Entrepreneurship,06/09/2026,15/09/2026,199,no,06/09/2026
+ACA-00294,Lorena Núñez Prieto,Lorena.nunez35@example.net,07700 900249,Barcelona,purchase,AI Automation Masterclass,Artificial Intelligence,2026-09-14,2026-09-16,129,1,14/09/2026
+ACA-00295,lorena núñez prieto,lorena.nunez32@example.org,+44 7700 900249,"barcelona ",purchase,No-Code Development,Development,06/09/2026,16/09/2026,89,,
+ACA-00296,MARÍA GÓMEZ GARRIDO,maria.gomez@example.com,0044 7700 900 456,Bilbao,purchase,Data Analytics Bootcamp,Data,10/09/2026,16/09/2026,249,FALSE,10/09/2026
+ACA-00297,Celia Castro Rodríguez,celia.castro36@example.org,07700 900627,Málaga,purchase,Digital Business Strategy,Business,14/09/2026,16/09/2026,149,yes,14/09/2026
+ACA-00298,eva serrano ortega,eva.serrano@example.org,,Madrid,lead,Data Analytics Bootcamp,Data,17/09/2026,,,Yes,17/09/2026
+ACA-00299,Sergio Méndez Prieto,sergio.mendez52@example.com,+44 7700 900525,Madrid,lead,AI Automation Masterclass,Artificial Intelligence,18/09/2026,,,FALSE,18/09/2026
+ACA-00300,Samuel Álvarez Méndez,SAMUEL.ALVAREZ35@EXAMPLE.COM,,Madrid,lead,No-Code Development,Development,20/09/2026,,,no,20/09/2026
+ACA-00301,Martina Cortés Castro,Martina.cortes@example.net,+44 7700 900450,SEVILLA,purchase,AI Fundamentals,Artificial Intelligence,15/09/2026,20/09/2026,49,FALSE,15/09/2026
+ACA-00302,Diego  Peña Sánchez,"diego.pena63@example.org ",(+44) 7700-900-077,Madrid,purchase,No-Code Development,Development,17/09/2026,22/09/2026,89,yes,17/09/2026
+ACA-00303,Samuel Romero Ortega,,(+44) 7700-900-046,MADRID,purchase,Digital Business Strategy,Business,13/09/2026,23/09/2026,"149,00",,
+ACA-00304,NEREA RODRÍGUEZ ORTEGA,"  nerea.rodriguez21@example.com",+44 7700 900342,Madrid,purchase,AI Automation Masterclass,Artificial Intelligence,2026-09-22,2026-09-24,129,0,22/09/2026
+ACA-00305,Carmen Munoz Gil,carmen.munoz93@example.net,+447700900555,Madrid,purchase,Build Your First Startup,Entrepreneurship,22/09/2026,24/09/2026,199,yes,22/09/2026
+ACA-00306,Martina Vidal Gómez,martina.vidal15@example.com,(+44) 7700-900-776,Madrid,lead,AI Fundamentals,Artificial Intelligence,24/09/2026,,,Yes,24/09/2026
+ACA-00307," José Peña Ramírez ",jose.pena16@example.net,+44 7700 900213,Madrid,purchase,No-Code Development,Development,24/09/2026,25/09/2026,"89,00",TRUE,24/09/2026
+ACA-00308,Claudia  Álvarez Torres,claudia.alvarez@example.com,0044 7700 900 477,Málaga,lead,Data Analytics Bootcamp,Data,25/09/2026,,,1,25/09/2026
+ACA-00309,gonzalo sánchez castro,gonzalo.sanchez84@example.org,,Madrid,lead,AI Fundamentals,Artificial Intelligence,2026-09-25,,,,
+ACA-00310,Víctor Vidal Castro,victor.vidal35@example.net,000000000,Bilbao,lead,Build Your First Startup,Entrepreneurship,29/09/2026,,,,
+ACA-00311,eva pérez torres,Eva.perez@example.org,+44 7700 900033,Madrid,purchase,Build Your First Startup,Entrepreneurship,2026-09-25,2026-09-29,199,1,25/09/2026
+ACA-00312,Martina Núñez Cano,martina.nunez@example.org,+447700900236,VALENCIA,purchase,No-Code Development,Development,20/09/2026,30/09/2026,89,Yes,20/09/2026
+ACA-00313,Lucía Muñoz Peña,lucia.munoz@example.com,07700 900859,Valencia,purchase,AI Automation Masterclass,Artificial Intelligence,26/09/2026,01/10/2026,129,withdrawn,26/09/2026
+ACA-00314,NEREA MÉNDEZ CORTÉS,nerea.mendez41@example.org,0044 7700 900 828,Málaga,purchase,Build Your First Startup,Entrepreneurship,23/09/2026,03/10/2026,free,No,23/09/2026
+ACA-00315,José Castillo Herrera,JOSE.CASTILLO@EXAMPLE.NET,07700 900349,Barcelona,purchase,Data Analytics Bootcamp,Data,24/09/2026,04/10/2026,249,yes,24/09/2026
+ACA-00316,Eva Rubio Navarro,"  eva.rubio@example.net",(+44) 7700-900-043,Madrid,lead,Data Analytics Bootcamp,Data,05/10/2026,,,FALSE,05/10/2026
+ACA-00317,Enrique Núñez Gómez,"enrique.nunez39@example.net ",+447700900876,Zaragoza,lead,Build Your First Startup,Entrepreneurship,05/10/2026,,,TRUE,05/10/2026
+ACA-00318,ADRIÁN TORRES MOLINA,"  adrian.torres@example.com",,ZARAGOZA,purchase,No-Code Development,Development,27/09/2026,06/10/2026,"89,00",,
+ACA-00319,irene rodríguez sánchez,irene.rodriguez@example.net,+447700900879,Sevilla,lead,Build Your First Startup,Entrepreneurship,07-10-2026,,,1,07/10/2026
+ACA-00320,Inés Vidal Ortega,"  ines.vidal83@example.com",+447700900761,Granada,lead,Digital Business Strategy,Business,08/10/2026,,,,
+ACA-00321,TOMÁS TORRES PEÑA,tomas.torres@example.com,+44 7700 900126,GRANADA,lead,AI Fundamentals,Artificial Intelligence,08/10/2026,,,1,08/10/2026
+ACA-00322,Víctor Peña Gil,victor.pena@example.org,,Madrid,purchase,Data Analytics Bootcamp,Data,07-10-2026,08-10-2026,249,TRUE,07/10/2026
+ACA-00323,Claudia Ramírez Blanco,,07700 900833,Zaragoza,purchase,AI Automation Masterclass,Artificial Intelligence,02/10/2026,08/10/2026,129,yes,02/10/2026
+ACA-00324,Ángel Castillo Cabrera,angel.castillo@example.net,,Madrid,lead,AI Automation Masterclass,Artificial Intelligence,08/10/2026,,,no,08/10/2026
+ACA-00325,Alba Calvo Molina,alba.calvo93@example.net,+44 7700 900533,Madrid,purchase,No-Code Development,Development,04/10/2026,09/10/2026,89,,
+ACA-00326," Samuel Fernández Sánchez ",Samuel.fernandez@example.net,+44 7700 900501,Barcelona,lead,Data Analytics Bootcamp,Data,09/10/2026,,,,
+ACA-00327,Lucia Alvarez Ramirez,LUCIA.ALVAREZ@EXAMPLE.ORG,+44 7700 900872,Barcelona,lead,No-Code Development,Development,10/10/2026,,,,
+ACA-00328,Ana Blanco Calvo,ana.blanco15@example.net,,"madrid ",lead,No-Code Development,Development,13/10/2026,,,yes,13/10/2026
+ACA-00329,Marcos Serrano Vidal,marcos.serrano@example.net,07700 900653,Zaragoza,lead,Build Your First Startup,Entrepreneurship,13/10/2026,,,TRUE,13/10/2026
+ACA-00330,Martina Cortés Castro,MARTINA.CORTES@EXAMPLE.NET,(+44) 7700-900-450,Sevilla,purchase,Build Your First Startup,Entrepreneurship,14/10/2026,14/10/2026,199,0,14/10/2026
+ACA-00331,Irene  Molina Méndez,irene.molina72@example.com,07700 900366,Madrid,purchase,No-Code Development,Development,15/10/2026,15/10/2026,89,FALSE,15/10/2026
+ACA-00332,Nerea  Blanco Gómez,nerea.blanco5@example.com,(+44) 7700-900-900,Zaragoza,purchase,Digital Business Strategy,Business,12/10/2026,15/10/2026,149,no,12/10/2026
+ACA-00333,Ángel Gómez Fernández,claudia.gomez59@example.com,(+44) 7700-900-362,Madrid,purchase,Build Your First Startup,Entrepreneurship,15/10/2026,15/10/2026,199,yes,15/10/2026
+ACA-00334,Raúl Álvarez Iglesias,RAUL.ALVAREZ@EXAMPLE.COM,,Madrid,lead,Data Analytics Bootcamp,Data,15/10/2026,,,1,15/10/2026
+ACA-00335,DANIEL LEÓN CALVO,daniel.leon96@example.com,07700 900591,Valencia,purchase,Data Analytics Bootcamp,Data,16/10/2026,16/10/2026,249,0,16/10/2026
+ACA-00336,Jose Herrera Herrera,JOSE.HERRERA@EXAMPLE.ORG,,Barcelona,lead,AI Fundamentals,Artificial Intelligence,16/10/2026,,,Yes,16/10/2026
+ACA-00337,Lorena Martínez Núñez,lorena.martinez@example.com,+44 7700 900945,Bilbao,purchase,AI Automation Masterclass,Artificial Intelligence,17/10/2026,17/10/2026,"129,00",FALSE,17/10/2026
+ACA-00338,Jose Castro Vidal,jose.castro@example.net,07700 900471,Granada,purchase,AI Fundamentals,Artificial Intelligence,2026-10-19,2026-10-20,49,Yes,19/10/2026
+ACA-00339,José  Castro Vidal,jose.castro14@example.org,0044 7700 900 471,Granada,purchase,AI Automation Masterclass,Artificial Intelligence,12/10/2026,20/10/2026,129,,
+ACA-00340,Rocío Calvo Marín,rocio.calvo@example.net,,Valencia,purchase,Data Analytics Bootcamp,Data,20/10/2026,20/10/2026,249,no,20/10/2026
+ACA-00341,Laura Ortega Castro,LAURA.ORTEGA57@EXAMPLE.NET,(+44) 7700-900-954,BILBAO,purchase,Digital Business Strategy,Business,2026-10-12,2026-10-20,149,,
+ACA-00342,Enrique Rodríguez Sánchez,enrique.rodriguez@example.net,,Barcelona,purchase,No-Code Development,Development,16/10/2026,20/10/2026,89,yes,16/10/2026
+ACA-00343,Óscar Gómez Rodríguez,OSCAR.GOMEZ@EXAMPLE.COM,000000000,Málaga,lead,Build Your First Startup,Entrepreneurship,21/10/2026,,,TRUE,21/10/2026
+ACA-00344,Elena Gómez García,,,ZARAGOZA,purchase,Digital Business Strategy,Business,19/10/2026,21/10/2026,149,No,19/10/2026
+ACA-00345,Sofia Fernandez Navarro,"  sofia.fernandez@example.org",,Madrid,lead,Digital Business Strategy,Business,21/10/2026,,,,
+ACA-00346,Álvaro Iglesias Navarro,alvaro.iglesias@example.com,+44 7700 900109,Barcelona,lead,Digital Business Strategy,Business,22/10/2026,,,Yes,22/10/2026
+ACA-00347,Ángel Gómez Fernández,"  angel.gomez60@example.net",07700 900799,Madrid,purchase,No-Code Development,Development,14/10/2026,23/10/2026,89,1,14/10/2026
+ACA-00348,Beatriz León Rubio,beatriz.leon88@example.org,0044 7700 900 031,Madrid,purchase,Build Your First Startup,Entrepreneurship,14/10/2026,24/10/2026,"199,00",1,14/10/2026
+ACA-00349,Samuel Guerrero Romero,samuel.guerrero4@example.com,+44 7700 900744,Madrid,purchase,AI Fundamentals,Artificial Intelligence,24/10/2026,24/10/2026,49,TRUE,24/10/2026
+ACA-00350,Víctor Romero Marín,VICTOR.ROMERO@EXAMPLE.NET,+447700900689,Madrid,purchase,AI Automation Masterclass,Artificial Intelligence,16/10/2026,25/10/2026,129,1,16/10/2026
+ACA-00351,CELIA CASTRO RODRÍGUEZ,celia.castro36@example.org,(+44) 7700-900-627,Malaga,purchase,Data Analytics Bootcamp,Data,16/10/2026,26/10/2026,249,TRUE,16/10/2026
+ACA-00352,Rubén López Gómez,ruben.lopez49@example.net,07700 900030,Barcelona,purchase,Digital Business Strategy,Business,24/10/2026,28/10/2026,"-149,00",,
+ACA-00353," Diego Rubio Ortega ",diego.rubio55@example.org,,MADRID,lead,Data Analytics Bootcamp,Data,28/10/2026,,,yes,28/10/2026
+ACA-00354,Rubén Martínez Herrera,ruben.martinez23@example.net,+44 7700 900372,"granada ",lead,Data Analytics Bootcamp,Data,28/10/2026,,,no,28/10/2026
+ACA-00355,Andrés León Guerrero,andres.leon71@example.net,+44 7700 900217,Madrid,purchase,Build Your First Startup,Entrepreneurship,26/10/2026,30/10/2026,199,TRUE,26/10/2026
+ACA-00356,Hector Calvo Marin,hector.calvo87@example.org,(+44) 7700-900-278,Madrid,purchase,No-Code Development,Development,2026-10-27,2026-10-30,89,TRUE,27/10/2026
+ACA-00357,Elena  Gómez León,,07700 900352,Zaragoza,purchase,Digital Business Strategy,Business,26/10/2026,30/10/2026,149,no,26/10/2026
+ACA-00358,Ainhoa Sánchez Molina,AINHOA.SANCHEZ@EXAMPLE.ORG,+44 7700 900886,Granada,purchase,No-Code Development,Development,25/10/2026,31/10/2026,"89,00",1,25/10/2026
+ACA-00359,Óscar Gil López,Oscar.gil60@example.net,07700 900029,Madrid,purchase,Build Your First Startup,Entrepreneurship,26/10/2026,31/10/2026,199,Yes,26/10/2026
+ACA-00360,Alvaro Gil Torres,alvaro.gil86@example.net,(+44) 7700-900-891,Sevilla,purchase,AI Automation Masterclass,Artificial Intelligence,01-11-2026,02-11-2026,129,1,01/11/2026
+ACA-00361,Álvaro Garrido Marín,ALVARO.GARRIDO@EXAMPLE.ORG,+447700900413,Bilbao,lead,Data Analytics Bootcamp,Data,02/11/2026,,,,
+ACA-00362,Samuel Guerrero Romero,"  samuel.guerrero4@example.com",07700 900744,"madrid ",purchase,Data Analytics Bootcamp,Data,27/10/2026,03/11/2026,249,1,27/10/2026
+ACA-00363,Rocio Prieto Navarro,Rocio.prieto@example.org,+44 7700 900845,Zaragoza,lead,No-Code Development,Development,03/11/2026,,,FALSE,03/11/2026
+ACA-00364,Rocío  Prieto Navarro,rocio.prieto38@example.com,07700 900845,Zaragoza,purchase,AI Automation Masterclass,Artificial Intelligence,03/11/2026,03/11/2026,129,0,03/11/2026
+ACA-00365,rubén pérez navarro,RUBEN.PEREZ@EXAMPLE.COM,(+44) 7700-900-197,Málaga,lead,AI Fundamentals,Artificial Intelligence,04/11/2026,,,TRUE,04/11/2026
+ACA-00366,Ines Leon Nunez,"  ines.leon82@example.org",+44 7700 900659,Madrid,lead,Build Your First Startup,Entrepreneurship,04/11/2026,,,,
+ACA-00367,Íñigo Rubio Herrera,inigo.rubio40@example.org,,Madrid,purchase,Build Your First Startup,Entrepreneurship,29/10/2026,05/11/2026,199,withdrawn,29/10/2026
+ACA-00368,Lucía Castro Garrido,lucia.castro43@example.net,+447700900566,ZARAGOZA,purchase,AI Automation Masterclass,Artificial Intelligence,30/10/2026,06/11/2026,129,1,30/10/2026
+ACA-00369,Lucía Rodríguez Marín,lucia.rodriguez@example.org,(+44) 7700-900-106,Granada,lead,No-Code Development,Development,06/11/2026,,,,
+ACA-00370,Iván Peña Cabrera,"  ivan.pena@example.org",+44 7700 900581,Bilbao,lead,Build Your First Startup,Entrepreneurship,06/11/2026,,,No,06/11/2026
+ACA-00371,Íñigo Calvo Medina,inigo.calvo@example.com,0044 7700 900 400,Barcelona,purchase,Digital Business Strategy,Business,30/10/2026,06/11/2026,"149,00",No,30/10/2026
+ACA-00372,Laura  Torres Martínez,laura.torres74@example.org,0044 7700 900 922,Madrid,purchase,Build Your First Startup,Entrepreneurship,05/11/2026,07/11/2026,199,yes,05/11/2026
+ACA-00373,Beatriz Díaz Pérez,,,Granada,purchase,Digital Business Strategy,Business,29/10/2026,07/11/2026,149,TRUE,29/10/2026
+ACA-00374,Javier López Prieto,javier.lopez69@example.com,,Madrid,lead,AI Fundamentals,Artificial Intelligence,07/11/2026,,,1,07/11/2026
+ACA-00375,Celia Lozano López,CELIA.LOZANO93@EXAMPLE.COM,07700 900346,Madrid,purchase,AI Fundamentals,Artificial Intelligence,2026-11-04,2026-11-10,49,Yes,04/11/2026
+ACA-00376,Daniel Fernández Cano,daniel.fernandez71@example.com,,Valencia,purchase,AI Automation Masterclass,Artificial Intelligence,06/11/2026,10/11/2026,129,no,06/11/2026
+ACA-00377,Joaquín  Vidal García,JOAQUIN.VIDAL50@EXAMPLE.ORG,0044 7700 900 934,Sevilla,purchase,No-Code Development,Development,05/11/2026,11/11/2026,89,,
+ACA-00378,Enrique Calvo Ramírez,enrique.calvo@example.org,+44 7700 900403,Málaga,purchase,Data Analytics Bootcamp,Data,07/11/2026,11/11/2026,"249,00",No,07/11/2026
+ACA-00379,Lorena García Peña,"lorena.garcia57@example.net ",,Barcelona,lead,Digital Business Strategy,Business,11/11/2026,,,TRUE,11/11/2026
+ACA-00380,Víctor León Calvo,"  victor.leon@example.com",,"valencia ",lead,Data Analytics Bootcamp,Data,2026-11-11,,,No,11/11/2026
+ACA-00381,Jaime Prieto Fernández,JAIME.PRIETO46@EXAMPLE.NET,(+44) 7700-900-605,Barcelona,purchase,Data Analytics Bootcamp,Data,08/11/2026,12/11/2026,249,Yes,08/11/2026
+ACA-00382,Raul Perez Rubio,RAUL.PEREZ@EXAMPLE.COM,,"sevilla ",lead,AI Fundamentals,Artificial Intelligence,12/11/2026,,,,
+ACA-00383,Diego Méndez Díaz,,(+44) 7700-900-484,Málaga,purchase,AI Fundamentals,Artificial Intelligence,05/11/2026,12/11/2026,49,,
+ACA-00384," Víctor Ortega Guerrero ",victor.ortega77@example.net,+44 7700 900597,Granada,lead,AI Fundamentals,Artificial Intelligence,14/11/2026,,,yes,14/11/2026
+ACA-00385,Raúl Castro Blanco,raul.castro58@example.com,+44 7700 900805,Barcelona,purchase,No-Code Development,Development,04/11/2026,14/11/2026,89,FALSE,04/11/2026
+ACA-00386,Julia Herrera Gómez,julia.herrera54@example.net,(+44) 7700-900-806,Bilbao,lead,Data Analytics Bootcamp,Data,15/11/2026,,,Yes,15/11/2026
+ACA-00387,eva ortega núñez,eva.ortega49@example.net,+447700900374,Madrid,purchase,AI Automation Masterclass,Artificial Intelligence,15/11/2026,15/11/2026,129,,
+ACA-00388,Ángel Medina Garrido,Angel.medina@example.net,+44 7700 900858,Granada,purchase,AI Automation Masterclass,Artificial Intelligence,06/11/2026,16/11/2026,129,yes,06/11/2026
+ACA-00389,Víctor Romero Marín,"  victor.romero@example.net",+44 7700 900689,Madrid,purchase,Build Your First Startup,Entrepreneurship,17/11/2026,17/11/2026,199,withdrawn,17/11/2026
+ACA-00390,Diego Méndez Cabrera,DIEGO.MENDEZ68@EXAMPLE.ORG,+44 7700 900874,Sevilla,purchase,AI Fundamentals,Artificial Intelligence,12/11/2026,19/11/2026,49,1,12/11/2026
+ACA-00391,LAURA CABRERA MÉNDEZ,LAURA.CABRERA25@EXAMPLE.NET,,Bilbao,lead,Build Your First Startup,Entrepreneurship,21/11/2026,,,1,21/11/2026
+ACA-00392,Rocío Castro Méndez,rocio.castro88@example.net,+44 7700 900512,ZARAGOZA,lead,AI Fundamentals,Artificial Intelligence,22/11/2026,,,1,22/11/2026
+ACA-00393,mario lozano iglesias,MARIO.LOZANO43@EXAMPLE.COM,+44 1234,Sevilla,lead,Digital Business Strategy,Business,24/11/2026,,,1,24/11/2026
+ACA-00394,Cristina Cano Iglesias,cristina.cano@example.net,+44 7700 900969,Granada,purchase,Digital Business Strategy,Business,22/11/2026,24/11/2026,149,1,22/11/2026
+ACA-00395,Sergio Cabrera Rubio,sergio.cabrera@example.org,07700 900024,Bilbao,purchase,Build Your First Startup,Entrepreneurship,19/11/2026,25/11/2026,199,no,19/11/2026
+ACA-00396,Ines Cano Ortega,ines.cano43@example.org,0044 7700 900 419,Zaragoza,purchase,AI Fundamentals,Artificial Intelligence,15/11/2026,25/11/2026,49,yes,15/11/2026
+ACA-00397,Ana López Iglesias,ana.lopez@example.net,(+44) 7700-900-592,Bilbao,purchase,AI Automation Masterclass,Artificial Intelligence,25/11/2026,27/11/2026,"129,00",withdrawn,25/11/2026
+ACA-00398,ana lópez iglesias,ana.lopez3@example.com,07700 900592,Bilbao,purchase,Digital Business Strategy,Business,23/11/2026,27/11/2026,149,1,23/11/2026
+ACA-00399,víctor ramírez blanco,victor.ramirez8@example.com,+44 7700 900491,Madrid,lead,AI Automation Masterclass,Artificial Intelligence,27/11/2026,,,No,27/11/2026
+ACA-00400,Ángel Fernández Cortés,angel.fernandez62@example.com,(+44) 7700-900-243,Madrid,lead,Data Analytics Bootcamp,Data,28/11/2026,,,yes,28/11/2026

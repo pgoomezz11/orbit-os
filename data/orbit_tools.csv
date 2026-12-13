@@ -1,0 +1,121 @@
+billing_record_id,customer_email,product_name,subscription_id,billing_date,billing_status,amount_eur,subscription_status
+TOO-00001,"  elena.alvarez79@example.com",Founder Pro Toolkit,SUB-00024,2023-09-23T08:09:00Z,paid,39.00,active
+TOO-00002,ELENA.ALVAREZ79@EXAMPLE.COM,Founder Pro Toolkit,SUB-00024,2023-10-23T14:11:00Z,paid,39.00,cancelled
+TOO-00003,nuria.navarro@example.com,Startup Resource Library,SUB-00042,2023-11-02T06:06:00Z,paid,9.00,cancelled
+TOO-00004,ines.mendez10@example.com,Startup Resource Library,SUB-00054,2023-12-19T22:37:00Z,paid,9.00,active
+TOO-00005,joaquin.navarro80@example.net,Startup Resource Library,SUB-00044,2023-12-22T11:02:00Z,paid,9.00,cancelled
+TOO-00006,marta.medina91@example.net,ORBIT Workspace,SUB-00021,2024-01-07T13:19:00Z,paid,12.00,cancelled
+TOO-00007,INES.MENDEZ10@EXAMPLE.COM,Startup Resource Library,SUB-00054,2024-01-18T19:52:00Z,paid,9.00,active
+TOO-00008,Ines.mendez10@example.com,Startup Resource Library,SUB-00054,2024-02-17T13:39:00Z,paid,9.00,cancelled
+TOO-00009,"  mario.marin54@example.net",Startup Resource Library,SUB-00018,2024-03-10T09:09:00Z,paid,9.00,cancelled
+TOO-00010,SAMUEL.RAMIREZ4@EXAMPLE.ORG,ORBIT Workspace,SUB-00017,2024-11-04T17:52:00Z,paid,12.00,cancelled
+TOO-00011,"  mario.ortega@example.com",AI Productivity Toolkit,SUB-00041,2025-01-28T11:19:00Z,paid,19.00,cancelled
+TOO-00012,"  mario.ortega@example.com",AI Productivity Toolkit,SUB-00041,2025-01-28T11:19:00Z,paid,19.00,cancelled
+TOO-00013,GONZALO.HERRERA@EXAMPLE.ORG,ORBIT Workspace,SUB-00045,2025-03-26T08:43:00Z,paid,12.00,cancelled
+TOO-00014,Samuel.iglesias66@example.com,Founder Pro Toolkit,SUB-00047,2025-04-17T21:29:00Z,paid,39.00,active
+TOO-00015,samuel.iglesias66@example.com,Founder Pro Toolkit,SUB-00047,2025-05-17T06:42:00Z,paid,39.00,cancelled
+TOO-00016,hector.martinez46@example.org,Founder Pro Toolkit,SUB-00010,2025-06-05T10:54:00Z,paid,39.00,cancelled
+TOO-00017,rocio.nunez@example.com,Founder Pro Toolkit,SUB-00023,2025-07-11T10:09:00Z,paid,39.00,cancelled
+TOO-00018,rocio.nunez@example.com,Founder Pro Toolkit,SUB-00023,2025-07-11T10:09:00Z,paid,39.00,cancelled
+TOO-00019,Alba.vidal24@example.net,AI Productivity Toolkit,SUB-00056,2025-08-22T18:09:00Z,paid,19.00,cancelled
+TOO-00020,javier.gomez80@example.com,Founder Pro Toolkit,SUB-00035,2025-09-22T10:40:00Z,paid,39.00,active
+TOO-00021,javier.garrido32@example.net,Founder Pro Toolkit,SUB-00036,2025-09-25T12:49:00Z,failed,0.00,active
+TOO-00022,javier.garrido32@example.net,Founder Pro Toolkit,SUB-00036,2025-09-25T12:49:00Z,failed,0.00,active
+TOO-00023,"  ines.calvo88@example.net",AI Productivity Toolkit,SUB-00037,2025-10-04T06:42:00Z,paid,19.00,active
+TOO-00024,javier.gomez80@example.com,Founder Pro Toolkit,SUB-00035,2025-10-22T21:32:00Z,paid,39.00,active
+TOO-00025,javier.garrido32@example.net,Founder Pro Toolkit,SUB-00036,2025-10-25T10:30:00Z,paid,39.00,active
+TOO-00026,INIGO.VIDAL84@EXAMPLE.NET,AI Productivity Toolkit,SUB-00002,2025-10-26T09:08:00Z,paid,19.00,active
+TOO-00027,"  ines.calvo88@example.net",AI Productivity Toolkit,SUB-00037,2025-11-03T08:55:00Z,paid,19.00,active
+TOO-00028,JAVIER.GOMEZ80@EXAMPLE.COM,Founder Pro Toolkit,SUB-00035,2025-11-21T19:58:00Z,paid,39.00,active
+TOO-00029,javier.garrido32@example.net,Founder Pro Toolkit,SUB-00036,2025-11-24T08:48:00Z,paid,39.00,active
+TOO-00030,inigo.vidal84@example.net,AI Productivity Toolkit,SUB-00002,2025-11-25T19:30:00Z,failed,0.00,cancelled
+TOO-00031,mario.rubio@example.net,Startup Resource Library,SUB-00016,2025-11-28T18:25:00Z,paid,9.00,active
+TOO-00032,ines.calvo88@example.net,AI Productivity Toolkit,SUB-00037,2025-12-03T12:39:00Z,paid,19.00,active
+TOO-00033,"  mario.rodriguez@example.org",ORBIT Workspace,SUB-00039,2025-12-12T22:20:00Z,paid,12.00,cancelled
+TOO-00034,javier.gomez80@example.com,Founder Pro Toolkit,SUB-00035,2025-12-21T22:05:00Z,paid,39.00,cancelled
+TOO-00035,"  javier.garrido32@example.net",Founder Pro Toolkit,SUB-00036,2025-12-24T11:55:00Z,paid,39.00,active
+TOO-00036,mario.rubio@example.net,Startup Resource Library,SUB-00016,2025-12-28T13:58:00Z,paid,9.00,cancelled
+TOO-00037,ines.calvo88@example.net,AI Productivity Toolkit,SUB-00037,2026-01-02T21:05:00Z,paid,19.00,active
+TOO-00038,JAVIER.GARRIDO32@EXAMPLE.NET,Founder Pro Toolkit,SUB-00036,2026-01-23T12:48:00Z,paid,39.00,cancelled
+TOO-00039,Ines.calvo88@example.net,AI Productivity Toolkit,SUB-00037,2026-02-01T17:11:00Z,paid,19.00,cancelled
+TOO-00040,ENRIQUE.PEREZ@EXAMPLE.ORG,ORBIT Workspace,SUB-00046,2026-03-13T13:18:00Z,paid,12.00,active
+TOO-00041,JAVIER.NUNEZ43@EXAMPLE.NET,AI Productivity Toolkit,SUB-00004,2026-03-31T18:55:00Z,paid,19.00,cancelled
+TOO-00042,laura.cortes@example.org,Founder Pro Toolkit,SUB-00006,2026-04-06T15:14:00Z,failed,0.00,cancelled
+TOO-00043,ENRIQUE.PEREZ@EXAMPLE.ORG,ORBIT Workspace,SUB-00046,2026-04-12T14:51:00Z,paid,12.00,active
+TOO-00044,diego.herrera78@example.org,Founder Pro Toolkit,SUB-00052,2026-04-22T19:29:00Z,paid,39.00,active
+TOO-00045,raul.romero@example.net,Founder Pro Toolkit,SUB-00025,2026-05-02T22:06:00Z,paid,39.00,cancelled
+TOO-00046,enrique.perez@example.org,ORBIT Workspace,SUB-00046,2026-05-12T16:42:00Z,paid,12.00,cancelled
+TOO-00047,Diego.herrera78@example.org,Founder Pro Toolkit,SUB-00052,2026-05-22T11:29:00Z,paid,39.00,active
+TOO-00048,NEREA.RODRIGUEZ21@EXAMPLE.COM,Founder Pro Toolkit,SUB-00030,2026-05-27T07:03:00Z,paid,39.00,active
+TOO-00049,eva.ortega32@example.org,AI Productivity Toolkit,SUB-00034,2026-06-14T17:35:00Z,paid,19.00,active
+TOO-00050,diego.herrera78@example.org,Founder Pro Toolkit,SUB-00052,2026-06-21T21:13:00Z,failed,0.00,cancelled
+TOO-00051,Claudia.pena88@example.net,ORBIT Workspace,SUB-00007,2026-06-25T08:09:00Z,paid,12.00,cancelled
+TOO-00052,nerea.rodriguez21@example.com,Founder Pro Toolkit,SUB-00030,2026-06-26T15:54:00Z,paid,39.00,active
+TOO-00053,celia.castro36@example.org,Founder Pro Toolkit,SUB-00033,2026-06-28T08:55:00Z,paid,39.00,active
+TOO-00054,oscar.gil60@example.net,Founder Pro Toolkit,SUB-00029,2026-07-03T13:23:00Z,failed,0.00,active
+TOO-00055,rocio.fernandez@example.com,AI Productivity Toolkit,SUB-00040,2026-07-08T13:05:00Z,paid,19.00,cancelled
+TOO-00056,cristina.medina85@example.net,AI Productivity Toolkit,SUB-00026,2026-07-10T08:15:00Z,paid,19.00,active
+TOO-00057,eva.ortega32@example.org,AI Productivity Toolkit,SUB-00034,2026-07-14T16:13:00Z,paid,19.00,active
+TOO-00058,daniel.leon96@example.com,AI Productivity Toolkit,SUB-00027,2026-07-18T08:57:00Z,paid,19.00,active
+TOO-00059,SERGIO.HERRERA71@EXAMPLE.NET,ORBIT Workspace,SUB-00055,2026-07-21T12:16:00Z,paid,12.00,active
+TOO-00060,Nerea.rodriguez21@example.com,Founder Pro Toolkit,SUB-00030,2026-07-26T20:57:00Z,paid,39.00,active
+TOO-00061,celia.castro36@example.org,Founder Pro Toolkit,SUB-00033,2026-07-28T17:37:00Z,paid,39.00,active
+TOO-00062,lucia.munoz@example.com,AI Productivity Toolkit,SUB-00028,2026-08-02T15:07:00Z,paid,19.00,active
+TOO-00063,oscar.gil60@example.net,Founder Pro Toolkit,SUB-00029,2026-08-02T16:29:00Z,paid,39.00,active
+TOO-00064,JULIA.MENDEZ58@EXAMPLE.COM,Startup Resource Library,SUB-00051,2026-08-02T15:32:00Z,paid,9.00,active
+TOO-00065,jose.castillo@example.net,Founder Pro Toolkit,SUB-00032,2026-08-05T17:27:00Z,paid,39.00,active
+TOO-00066,cristina.medina85@example.net,AI Productivity Toolkit,SUB-00026,2026-08-09T19:40:00Z,paid,19.00,active
+TOO-00067,eva.ortega32@example.org,AI Productivity Toolkit,SUB-00034,2026-08-13T06:40:00Z,paid,19.00,active
+TOO-00068,daniel.leon96@example.com,AI Productivity Toolkit,SUB-00027,2026-08-17T22:07:00Z,paid,19.00,active
+TOO-00069,"lorena.martinez@example.com ",AI Productivity Toolkit,SUB-00031,2026-08-18T17:52:00Z,paid,19.00,active
+TOO-00070,Sergio.herrera71@example.net,ORBIT Workspace,SUB-00055,2026-08-20T21:02:00Z,paid,12.00,cancelled
+TOO-00071,NEREA.RODRIGUEZ21@EXAMPLE.COM,Founder Pro Toolkit,SUB-00030,2026-08-25T12:57:00Z,paid,39.00,active
+TOO-00072,celia.castro36@example.org,Founder Pro Toolkit,SUB-00033,2026-08-27T07:56:00Z,paid,39.00,active
+TOO-00073,ruben.romero11@example.org,ORBIT Workspace,SUB-00057,2026-08-28T14:47:00Z,paid,12.00,active
+TOO-00074,lucia.munoz@example.com,AI Productivity Toolkit,SUB-00028,2026-09-01T22:34:00Z,paid,19.00,active
+TOO-00075,oscar.gil60@example.net,Founder Pro Toolkit,SUB-00029,2026-09-01T18:52:00Z,paid,39.00,active
+TOO-00076,julia.mendez58@example.com,Startup Resource Library,SUB-00051,2026-09-01T22:29:00Z,paid,9.00,active
+TOO-00077,"  jose.castillo@example.net",Founder Pro Toolkit,SUB-00032,2026-09-04T09:42:00Z,paid,39.00,active
+TOO-00078,CRISTINA.MEDINA85@EXAMPLE.NET,AI Productivity Toolkit,SUB-00026,2026-09-08T19:26:00Z,paid,19.00,active
+TOO-00079,EVA.MENDEZ@EXAMPLE.ORG,Founder Pro Toolkit,SUB-00048,2026-09-11T14:22:00Z,paid,,active
+TOO-00080,eva.ortega32@example.org,AI Productivity Toolkit,SUB-00034,2026-09-12T08:53:00Z,paid,19.00,active
+TOO-00081,martina.cortes@example.net,ORBIT Workspace,SUB-00013,2026-09-14T07:41:00Z,paid,12.00,active
+TOO-00082,"  maria.gomez@example.com",Founder Pro Toolkit,SUB-00022,2026-09-16T07:57:00Z,paid,39.00,active
+TOO-00083,daniel.leon96@example.com,AI Productivity Toolkit,SUB-00027,2026-09-16T21:25:00Z,paid,19.00,active
+TOO-00084,lorena.martinez@example.com,AI Productivity Toolkit,SUB-00031,2026-09-17T07:53:00Z,paid,19.00,active
+TOO-00085,nerea.rodriguez21@example.com,Founder Pro Toolkit,SUB-00030,2026-09-24T10:24:00Z,paid,39.00,active
+TOO-00086,maria.perez@example.com,Startup Resource Library,SUB-00053,2026-09-24T19:15:00Z,paid,9.00,active
+TOO-00087,jose.pena16@example.net,ORBIT Workspace,SUB-00038,2026-09-25T07:17:00Z,paid,12.00,active
+TOO-00088,Celia.castro36@example.org,Founder Pro Toolkit,SUB-00033,2026-09-26T22:11:00Z,paid,39.00,active
+TOO-00089,Ruben.romero11@example.org,ORBIT Workspace,SUB-00057,2026-09-27T11:39:00Z,paid,12.00,active
+TOO-00090,Hector.calvo87@example.org,ORBIT Workspace,SUB-00014,2026-09-30T17:57:00Z,paid,12.00,active
+TOO-00091,ainhoa.sanchez@example.org,AI Productivity Toolkit,SUB-00001,2026-10-01T06:09:00Z,paid,19.00,active
+TOO-00092,LUCIA.MUNOZ@EXAMPLE.COM,AI Productivity Toolkit,SUB-00028,2026-10-01T19:32:00Z,failed,0.00,active
+TOO-00093,oscar.gil60@example.net,Founder Pro Toolkit,SUB-00029,2026-10-01T22:56:00Z,paid,39.00,active
+TOO-00094,"julia.mendez58@example.com ",Startup Resource Library,SUB-00051,2026-10-01T18:38:00Z,paid,9.00,active
+TOO-00095,joaquin.torres85@example.net,Founder Pro Toolkit,SUB-00050,2026-10-02T09:34:00Z,paid,39.00,active
+TOO-00096,"  alvaro.gil86@example.net",Startup Resource Library,SUB-00020,2026-10-03T14:05:00Z,paid,9.00,active
+TOO-00097,jose.castillo@example.net,Founder Pro Toolkit,SUB-00032,2026-10-04T08:53:00Z,paid,39.00,active
+TOO-00098,alba.calvo93@example.net,AI Productivity Toolkit,SUB-00008,2026-10-09T10:55:00Z,paid,19.00,active
+TOO-00099,Julia.blanco18@example.net,AI Productivity Toolkit,SUB-00049,2026-10-09T20:38:00Z,paid,19.00,active
+TOO-00100,martina.cortes@example.net,ORBIT Workspace,SUB-00013,2026-10-14T10:48:00Z,paid,12.00,active
+TOO-00101,nerea.blanco5@example.com,Founder Pro Toolkit,SUB-00011,2026-10-15T06:05:00Z,paid,39.00,active
+TOO-00102,Daniel.leon96@example.com,AI Productivity Toolkit,SUB-00027,2026-10-16T15:40:00Z,paid,19.00,active
+TOO-00103,lorena.martinez@example.com,AI Productivity Toolkit,SUB-00031,2026-10-17T07:50:00Z,paid,19.00,active
+TOO-00104,MARIA.PEREZ@EXAMPLE.COM,Startup Resource Library,SUB-00053,2026-10-24T09:43:00Z,paid,9.00,active
+TOO-00105,celia.castro36@example.org,Founder Pro Toolkit,SUB-00033,2026-10-26T21:29:00Z,paid,39.00,active
+TOO-00106,ruben.romero11@example.org,ORBIT Workspace,SUB-00057,2026-10-27T19:01:00Z,paid,12.00,active
+TOO-00107,hector.calvo87@example.org,ORBIT Workspace,SUB-00014,2026-10-30T22:05:00Z,paid,12.00,active
+TOO-00108,ainhoa.sanchez@example.org,AI Productivity Toolkit,SUB-00001,2026-10-31T16:02:00Z,paid,19.00,active
+TOO-00109,oscar.gil60@example.net,Founder Pro Toolkit,SUB-00029,2026-10-31T19:33:00Z,paid,39.00,active
+TOO-00110,JULIA.MENDEZ58@EXAMPLE.COM,Startup Resource Library,SUB-00051,2026-10-31T11:25:00Z,paid,9.00,active
+TOO-00111,"alvaro.gil86@example.net ",Startup Resource Library,SUB-00020,2026-11-02T16:20:00Z,paid,9.00,active
+TOO-00112,samuel.guerrero4@example.com,ORBIT Workspace,SUB-00012,2026-11-03T10:53:00Z,paid,12.00,active
+TOO-00113,lucia.castro43@example.net,AI Productivity Toolkit,SUB-00019,2026-11-06T06:44:00Z,paid,19.00,active
+TOO-00114,julia.blanco18@example.net,AI Productivity Toolkit,SUB-00049,2026-11-08T12:08:00Z,paid,19.00,active
+TOO-00115,celia.lozano93@example.com,ORBIT Workspace,SUB-00009,2026-11-10T15:02:00Z,paid,12.00,active
+TOO-00116,Joaquin.vidal50@example.org,ORBIT Workspace,SUB-00015,2026-11-11T06:44:00Z,failed,0.00,active
+TOO-00117,angel.medina@example.net,AI Productivity Toolkit,SUB-00043,2026-11-16T21:15:00Z,paid,19.00,active
+TOO-00118,victor.romero@example.net,ORBIT Workspace,SUB-00005,2026-11-17T20:13:00Z,paid,12.00,active
+TOO-00119,maria.perez@example.com,Startup Resource Library,SUB-00053,2026-11-23T07:05:00Z,paid,,active
+TOO-00120,Sergio.cabrera@example.org,Startup Resource Library,SUB-00003,2026-11-25T18:20:00Z,paid,9.00,active
