@@ -17,6 +17,8 @@
 5. **The household-phone escalation was labelled "pass 5".** The Identity Lab log showed 4 rows as "pass 5 · pending review", although pass 3 had made that decision. *Caught by:* reading the Identity Lab screenshot. *Fix:* those links now record pass 3.
 6. **The Universe graph piled nodes on the centre.** Customers using all three divisions were placed on the ORBIT core node. *Caught by:* screenshot review. *Fix:* a minimum distance from the core and a wider layout.
 
+7. **Unverified figures in the test report.** The first draft listed 19 normalisation tests "+ config". The real count is 20. *Caught by:* re-running Vitest per file before submitting. *Fix:* corrected.
+
 ## 3. Decisions that needed human judgement
 
 - **A customer is an individual person** (no B2B accounts): from the brief.

@@ -4,7 +4,7 @@ All results below were produced by actually running the commands in the build en
 
 | Command | Result |
 |---|---|
-| `npm test` (Vitest) | **37 passed** — 3 files: normalisation (19), identity resolution (8), pipeline against real Postgres (9) + config |
+| `npm test` (Vitest) | **37 passed** — 3 files: normalisation (20), identity resolution (8), pipeline against real Postgres (9) |
 | `npm run validate` | **all PASS**: 670 raw rows · 0 false merges · 13 split people, all in the review queue · 12/12 shared-phone merges · 14/15 duplicates (the 15th duplicates a row with no usable identifier, so it is unresolved too) · 10/10 withdrawn consents |
 | `npx tsc --noEmit` | no errors (strict mode) |
 | `next build` | success, ESLint and type checks included |
