@@ -6,7 +6,14 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "data:generate": "tsx scripts/generate-data.ts",
+    "db:setup": "tsx --env-file-if-exists=.env.local scripts/db.ts setup",
+    "db:ingest": "tsx --env-file-if-exists=.env.local scripts/db.ts ingest",
+    "db:local": "tsx scripts/local-db.mts",
+    "validate": "tsx --env-file-if-exists=.env.local scripts/validate.ts"
   },
   "dependencies": {
     "lucide-react": "^1.91.0",
