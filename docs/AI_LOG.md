@@ -1,6 +1,6 @@
 # AI development log
 
-**Tool used:** Claude (Anthropic), working as an agent in a cloud workspace. It wrote the code, generated the data and ran the tests. **Human role (Pablo):** chose the business (ORBIT), wrote the product brief and the scope limits (2D only, no AI assistant, moderate complexity), and owns the decisions below. Everything in this log is what actually happened. Sections marked ✍️ are for Pablo to complete in his own words.
+**Tool used:** Claude (Anthropic), working as an agent in a cloud workspace. It wrote the code, generated the data and ran the tests. **Human role (Pablo):** chose the business (ORBIT), wrote the product brief and the scope limits (2D only, no AI assistant, moderate complexity), and owns the decisions below. Everything in this log is what actually happened. Pablo's own confirmation and notes are in sections 3–5.
 
 ## 1. What I asked for and got straight away
 
@@ -22,7 +22,7 @@
 ## 3. Decisions that needed human judgement
 
 - **A customer is an individual person** (no B2B accounts): from the brief.
-- **Pass 3 merges only when the names agree.** The brief says "merge and flag". The AI proposed that a shared phone with *different* names (a family) must go to review instead, so as not to merge two real people. ✍️ *Pablo: confirm or change.*
+- **Pass 3 merges only when the names agree.** The brief says "merge and flag". The AI proposed that a shared phone with *different* names (a family) must go to review instead, so as not to merge two real people. **Confirmed by Pablo:** I agree. Merging two family members because they share a phone would mix two real customers' histories and consent, which is worse than leaving a duplicate in the review queue.
 - **Name-only rows** (no usable email or phone) get their own contact and are never attached to someone else by name.
 - **Rows with a phone typed into the name field and no mobile** are left unresolved rather than "fixing" the data.
 - **Synthetic phones use the UK Ofcom drama range**, because no Spanish range is reserved for fiction.
@@ -30,11 +30,14 @@
 
 ## 4. What I wrote or fixed myself
 
-✍️ *Pablo: describe honestly what you changed by hand (for example the business paragraph, the decision above, text in the presentation). Leave empty rather than inventing.*
+- I chose the business (ORBIT and its three divisions), wrote the product brief and decided the scope limits: 2D only, no AI assistant, moderate complexity.
+- I deployed the project myself: published the repository on GitHub, created the Supabase database, loaded and validated the data (`npm run validate`, all checks PASS) and deployed it on Vercel.
+- I fixed a setup problem on my own machine (the terminal opened in the wrong folder) and checked that the live site works on my phone without login.
+- I did not write the application code by hand; Claude generated it, and I reviewed the screens and results.
 
 ## 5. One thing I now understand that I did not before
 
-✍️ *Pablo: one or two sentences in your own words.*
+I now understand that a CRM is mainly about identity: before any dashboard, you need rules to decide when two records are the same person, and those rules must be written down so every merge can be explained.
 
 ## Remaining limitations
 
